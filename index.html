@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial AI / agent systems — portfolio</title>
+<meta name="description" content="Industrial AI, agent systems, MCP, human-in-the-loop. Case studies: vibration diagnostics, operator authority platform, Grok→DeepSeek bridge.">
+<meta property="og:title" content="Industrial AI / agent systems — portfolio">
+<meta property="og:description" content="Case studies: vibration diagnostics, industrial agent platform, Grok→DeepSeek bridge.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="/">veless222<span>· industrial AI</span></a>
+<nav><a href="#cases">Кейсы</a><a href="#approach">Подход</a><a href="#contact">Контакты</a></nav></div></header>
+
+<main>
+<section class="hero wrap">
+  <p class="eyebrow">Industrial AI · agent systems · MCP</p>
+  <h1>Строю проверяемые AI-системы<br>для заводов и сервиса</h1>
+  <p class="lead">Human-in-the-loop, evidence-first отчёты, детерминированные правила и честные ограничения. Не «чат с нейросетью», а инженерия вокруг агента: кто решает, что считается доказательством и где обязателен человек.</p>
+  <div class="actions"><a class="btn primary" href="#cases">Смотреть кейсы</a><a class="btn" href="https://github.com/veless222" target="_blank" rel="noopener">GitHub</a></div>
+  <div class="stats"><div><b>4</b><span>публичных кейса/репо</span></div><div><b>ISO 10816-3</b><span>вибродиагностика</span></div><div><b>human-gate</b><span>для опасных действий</span></div></div>
+</section>
+
+<section id="cases" class="wrap">
+  <h2>Кейсы</h2>
+  <div class="grid">
+    <article class="card">
+      <img src="assets/vibro-demo.jpg" alt="Демо-отчёт вибродиагностики">
+      <div class="card-body"><p class="tag">Case study</p><h3>Вибродиагностика</h3>
+      <p>От сырого спектра к проверяемому отчёту: ISO 10816-3, детерминированные правила, evidence на каждый вывод, RAG отдельно от диагноза.</p>
+      <a href="https://github.com/veless222/vibro-diagnostics-case" target="_blank" rel="noopener">Открыть кейс →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-body"><p class="tag">Case study · NDA</p><h3>Nordicore Agent</h3>
+      <p>Industrial agent platform: тикеты, смены, job, human-gate, MCP, learning loop. Архитектура и trade-offs без клиентских данных.</p>
+      <a href="https://github.com/veless222/nordicore-agent-case" target="_blank" rel="noopener">Открыть кейс →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-body"><p class="tag">Open source</p><h3>Grok → DeepSeek bridge</h3>
+      <p>Grok имеет только GitHub. Мост: issue → Actions → DeepSeek → тесты → PR. Allowlist путей, без доступа к серверу.</p>
+      <a href="https://github.com/veless222/grok-deepseek-bridge" target="_blank" rel="noopener">Код и release →</a></div>
+    </article>
+    <article class="card">
+      <img src="assets/nordekor-mini.png" alt="Telegram Mini App">
+      <div class="card-body"><p class="tag">Product / mini app</p><h3>Nordekor</h3>
+      <p>Telegram Mini App: за 5 вопросов показывает, где ИИ-агент окупится, а где нет. HTML/CSS/JS + Telegram WebApp.</p>
+      <a href="https://github.com/veless222/nordekor-mini-app" target="_blank" rel="noopener">Репозиторий →</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="approach" class="wrap">
+  <h2>Подход</h2>
+  <div class="principles">
+    <div><h3>Evidence, не мнение</h3><p>Каждый вывод ссылается на факт: индикатор, бин спектра, трейс.</p></div>
+    <div><h3>Human-gate</h3><p>Опасные действия готовятся, но выполняются только после явного подтверждения.</p></div>
+    <div><h3>Детерминизм + LLM</h3><p>Правила и расчёты — проверяемые; LLM — только там, где он уместен.</p></div>
+    <div><h3>Честные ограничения</h3><p>«Недостаточно данных» — нормальный результат, а не повод выдумать диагноз.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Контакты</h2>
+  <p>Открыт к обсуждению industrial AI, агентных систем и внедрения.</p>
+  <p><a class="btn primary" href="https://nordicore.ru/" target="_blank" rel="noopener">nordicore.ru</a>
+  <a class="btn" href="https://t.me/nordekor" target="_blank" rel="noopener">Telegram @nordekor</a>
+  <a class="btn" href="https://github.com/veless222" target="_blank" rel="noopener">GitHub</a></p>
+</section>
+</main>
+<footer><div class="wrap">© 2026 veless222 · portfolio · updated 2026-12-05</div></footer>
+</body></html>
