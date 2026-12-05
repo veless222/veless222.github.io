@@ -34,3 +34,5 @@ h2{font-size:28px;margin:0 0 20px;letter-spacing:-.3px}
 .contact p{color:var(--muted)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:20px 0}
 @media(max-width:760px){h1{font-size:32px}.grid,.principles{grid-template-columns:1fr}.nav nav{display:none}}
+
+.brand-logo{width:34px;height:34px;border-radius:9px;object-fit:cover;margin-right:10px;vertical-align:middle;border:1px solid var(--line)}

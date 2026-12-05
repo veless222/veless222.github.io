@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NORDEKOR — чем занимаемся и что автоматизируем</title>
+<meta name="description" content="NORDEKOR: industrial AI и агентные системы. Операторский контур, диагностика, MCP, мобильные приложения, обучение моделей. Что автоматизируем и где human-gate.">
+<meta property="og:title" content="NORDEKOR — industrial AI / agent systems">
+<meta property="og:description" content="Что мы делаем: проверяемые AI-системы для промышленности и сервиса. Human-in-the-loop, evidence, MCP.">
+<meta property="og:image" content="https://veless222.github.io/assets/nordekor-logo.jpg">
+<link rel="stylesheet" href="styles.css">
+<style>
+.brand-logo{width:34px;height:34px;border-radius:9px;object-fit:cover;margin-right:10px;vertical-align:middle;border:1px solid var(--line)}
+.lockup{display:flex;align-items:center;gap:12px}
+.lockup img{width:64px;height:64px;border-radius:16px;border:1px solid var(--line)}
+.about-hero{padding:58px 24px 30px}
+.about-hero h1{font-size:42px;max-width:900px}
+.about-hero .lead{max-width:860px}
+.brand-line{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.brand-line img{width:54px;height:54px;border-radius:14px;border:1px solid var(--line)}
+.brand-line b{font-size:20px;letter-spacing:.18em}
+.brand-line span{color:var(--muted);font-size:13px}
+.detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.detail{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.detail h3{margin:0 0 6px;font-size:19px}.detail p{color:var(--muted);font-size:14px;margin:0 0 8px}
+.detail ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:14px}.detail li{margin:5px 0}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0}
+.flow div{background:#101923;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px;color:var(--muted);text-align:center}
+.flow b{display:block;color:var(--text);font-size:13px;margin-bottom:2px}
+.screens{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.shot{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shot img{width:100%;height:230px;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+.shot figcaption{padding:10px 12px;color:var(--muted);font-size:12px}
+.shot figcaption b{color:var(--text)}
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.principles div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.principles h3{margin:0 0 5px;font-size:16px}.principles p{margin:0;color:var(--muted);font-size:14px}
+.not{margin:14px 0 0;padding:14px 16px;border:1px solid #3a2712;background:#21180e;border-radius:12px;color:#f6d7a7;font-size:14px}
+@media(max-width:800px){.detail-grid,.screens,.principles{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.about-hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="/"><img class="brand-logo" src="assets/nordekor-logo.jpg" alt="Nordekor">NORDEKOR<span>· industrial AI</span></a>
+<nav><a href="company.html">Что делаем</a><a href="index.html#cases">Кейсы</a><a href="projects.html">Все проекты</a><a href="index.html#contact">Контакты</a></nav></div></header>
+
+<main>
+<section class="about-hero wrap">
+  <div class="brand-line"><img src="assets/nordekor-logo.jpg" alt="Логотип Nordekor"><b>NORDEKOR</b><span>industrial AI · agent systems</span></div>
+  <p class="eyebrow">Что мы делаем</p>
+  <h1>Автоматизируем инженерные решения,<br>а не «чат с нейросетью»</h1>
+  <p class="lead">NORDEKOR строит проверяемые AI-системы для промышленности и сервиса: агент берёт рутину, но опасные действия проходят human-gate. Каждый вывод имеет evidence, каждое ограничение проговорено, а код и данные клиентов остаются под NDA.</p>
+  <div class="actions"><a class="btn primary" href="#automation">Что автоматизируем</a><a class="btn" href="projects.html">Все проекты</a><a class="btn" href="index.html#cases">Кейсы</a></div>
+</section>
+
+<section id="automation" class="wrap">
+<h2>Что автоматизируем</h2>
+<div class="detail-grid">
+  <div class="detail"><h3>Операторский контур</h3><p>Заявка или инцидент не теряется в чатах: тикет → смена → job → решение → evidence.</p><ul><li>human-gate на опасные действия</li><li>тикеты, смены, ответственные</li><li>trace и evidence на каждый шаг</li></ul></div>
+  <div class="detail"><h3>Диагностика оборудования</h3><p>Сырой сигнал превращается в проверяемый screening-отчёт, а не в «диагноз от LLM».</p><ul><li>ISO 10816-3 зоны и правила</li><li>CAN/ELM/J2534 + OBD/UDS шлюз</li><li>read-only: без OT-write</li></ul></div>
+  <div class="detail"><h3>Агентная инженерия</h3><p>MCP-инструменты, allowlist путей, тесты и PR — агент работает в ограниченном контуре.</p><ul><li>Grok issue → Actions → DeepSeek → PR</li><li>fail-closed, без доступа к серверу</li><li>проверяемые патчи и тесты</li></ul></div>
+  <div class="detail"><h3>Обучение и оценка моделей</h3><p>Language Lab: SFT/LoRA, IAA, провенанс и два truth-domain вместо смешивания фактов и интерпретаций.</p><ul><li>SFT 504 строки, triad LoRA</li><li>κ ≥ 0.80 и human-gate</li><li>«Коловрат» — modern_myth, не древний канон</li></ul></div>
+  <div class="detail"><h3>Мобильные и AR-сценарии</h3><p>Пульт, обходы, съёмка объектов и обучающие приложения — iOS/Android/Telegram.</p><ul><li>Capacitor-пульт, ARKit/LiDAR</li><li>Android-обходы и игры</li><li>офлайн-очереди и parental controls</li></ul></div>
+  <div class="detail"><h3>Контент и медиа</h3><p>Пайплайны сценарий → картинка → голос → сборка, с QC на стороне дирижёра.</p><ul><li>Portal Vedy / Video Pipeline</li><li>разделение студии и оркестратора</li><li>без vendoring render</li></ul></div>
+</div>
+</section>
+
+<section class="wrap">
+<h2>Как это работает</h2>
+<div class="flow">
+  <div><b>1. Сигнал</b>заявка, спектр, камера, обход</div>
+  <div><b>2. Контекст</b>тикет, смена, история, evidence</div>
+  <div><b>3. Агент</b>MCP, правила, LLM отдельно</div>
+  <div><b>4. Human-gate</b>кто подтвердил и почему</div>
+  <div><b>5. Результат</b>job, отчёт, trace, обучение</div>
+</div>
+<p class="muted" style="color:var(--muted);font-size:13px">Схема — общая рамка; в каждом проекте свой контур и свои ограничения.</p>
+</section>
+
+<section class="wrap">
+<h2>Скриншоты и артефакты</h2>
+<div class="screens">
+  <figure class="shot"><img src="assets/vibro-demo.jpg" alt="Демо-отчёт вибродиагностики"><figcaption><b>Вибродиагностика.</b> Демо-отчёт на синтетических данных: зоны ISO, evidence, ограничения.</figcaption></figure>
+  <figure class="shot"><img src="assets/nordekor-mini.png" alt="Telegram Mini App Nordekor"><figcaption><b>Nordekor Mini App.</b> Пять вопросов — где агент окупится, а где нет.</figcaption></figure>
+  <figure class="shot"><img src="assets/agent-architecture.png" alt="Архитектура Nordicore Agent"><figcaption><b>Nordicore Agent.</b> Тикеты, смены, MCP, human approval, evidence.</figcaption></figure>
+  <figure class="shot"><img src="assets/language-lab-architecture.png" alt="Архитектура Language Lab"><figcaption><b>Language Lab.</b> Корпус → SFT → triad LoRA → IAA → /ask, с провенансом.</figcaption></figure>
+</div>
+</section>
+
+<section class="wrap">
+<h2>Принципы</h2>
+<div class="principles">
+  <div><h3>Evidence, не мнение</h3><p>Каждый вывод ссылается на факт: индикатор, бин спектра, trace.</p></div>
+  <div><h3>Human-gate</h3><p>Опасные действия готовятся, но выполняются только после явного подтверждения.</p></div>
+  <div><h3>Детерминизм + LLM</h3><p>Правила и расчёты проверяемы; LLM — только там, где уместен.</p></div>
+  <div><h3>Честные ограничения</h3><p>«Недостаточно данных» — нормальный результат, а не повод выдумать диагноз.</p></div>
+</div>
+<div class="not"><b>Чего мы не делаем:</b> не заменяем SCADA/ПАК и не сертифицируем; не выполняем OT-write без отдельного контура и человека; не выдаём современные реконструкции за исторический канон; не публикуем код и данные клиентов.</div>
+</section>
+
+<section class="wrap" style="padding-bottom:50px">
+<h2>Куда смотреть дальше</h2>
+<div class="detail-grid">
+  <div class="detail"><h3>Кейсы</h3><p>Вибродиагностика, Nordicore Agent, Language Lab, Grok → DeepSeek.</p><p><a href="index.html#cases">Открыть кейсы →</a></p></div>
+  <div class="detail"><h3>Все проекты</h3><p>Полная карта: флагманы, мобильные приложения, private demo, NDA и archive.</p><p><a href="projects.html">Все проекты →</a></p></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 NORDEKOR · industrial AI · <a href="https://github.com/veless222" target="_blank" rel="noopener">GitHub</a> · обновлено 2026-12-06</div></footer>
+</body></html>
