@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Все проекты — portfolio</title>
+<meta name="description" content="Карта проектов: industrial AI, агентные системы, диагностика, игры, исследования. Публичные кейсы, private demo, NDA.">
+<link rel="stylesheet" href="styles.css">
+<style>
+.projects-table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+.projects-table th,.projects-table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.projects-table th{background:#101923;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.projects-table td{color:#dbe7f3}.projects-table tr:last-child td{border-bottom:0}
+.status{display:inline-block;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700;white-space:nowrap}
+.public{background:#0e3b33;color:#8ff0dc}.private{background:#1b2d44;color:#b9d4ff}.nda{background:#3a2712;color:#f6d7a7}.archive{background:#2a2f36;color:#aab6c3}
+.projects-table a{color:var(--accent)}
+@media(max-width:760px){.projects-table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="/">veless222<span>· industrial AI</span></a>
+<nav><a href="index.html#cases">Кейсы</a><a href="projects.html">Все проекты</a><a href="index.html#contact">Контакты</a></nav></div></header>
+<main class="wrap">
+<section style="padding-top:50px">
+<p class="eyebrow">Project Atlas</p>
+<h1>Все проекты</h1>
+<p class="lead">Карта работ: что публично, что private/NDA, что свернуто. Код закрытых проектов и клиентские данные не публикуются.</p>
+<p><a class="btn primary" href="https://github.com/veless222/project-atlas" target="_blank" rel="noopener">Atlas на GitHub</a></p>
+</section>
+
+<section>
+<h2>Флагманы</h2>
+<table class="projects-table">
+<thead><tr><th>Проект</th><th>Что это</th><th>Стек</th><th>Статус</th></tr></thead>
+<tbody>
+<tr><td><b>Nordicore Agent</b></td><td>Industrial agent platform: тикеты, смены, job, human-gate, MCP, evidence</td><td>Python, FastAPI, React/TS, Node, PostgreSQL, Docker</td><td><span class="status nda">NDA</span> <a href="https://github.com/veless222/nordicore-agent-case">case</a></td></tr>
+<tr><td><b>Vibro Diagnostics</b></td><td>ISO 10816-3, детерминированные правила, evidence-first отчёты</td><td>Python, FastAPI, rules, RAG</td><td><span class="status public">Public case</span> <a href="https://github.com/veless222/vibro-diagnostics-case">case</a></td></tr>
+<tr><td><b>Grok → DeepSeek Bridge</b></td><td>Issue → GitHub Actions → DeepSeek → тесты → PR</td><td>Python, GitHub Actions, DeepSeek</td><td><span class="status public">Public code</span> <a href="https://github.com/veless222/grok-deepseek-bridge">repo</a></td></tr>
+</tbody></table>
+</section>
+
+<section>
+<h2>Продукты и лаборатории</h2>
+<table class="projects-table">
+<thead><tr><th>Проект</th><th>Что это</th><th>Стек / ключевое</th><th>Статус</th></tr></thead>
+<tbody>
+<tr><td><b>Object Scan Lab</b></td><td>iPhone LiDAR/ARKit → LAN-сервер → 3D/NeRF, QC и human-gate</td><td>Python, FastAPI, ARKit, NeRF/3D</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>Diagnostic Gateway</b></td><td>CAN/ELM/J2534 + OBD/UDS в одном шлюзе, HTTP/WebSocket</td><td>Python, FastAPI, WebSocket, SocketCAN</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>Skyblades</b></td><td>Roblox Place: серверный полёт, 10 перьев, XP, учебный удар</td><td>Luau, Rojo, Roblox</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>Povilitel II</b></td><td>Android-игра об ИИ-грамотности: сюжет, миссии, арена, TTS, parental controls</td><td>Kotlin/Java, Android SDK</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>BirdWatch</b></td><td>Распределённые биоакустика + видео: BirdNET, GPU, Hikvision, sandbox learning</td><td>Python, BirdNET, OpenCV, GPU</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>EcoSystem / cam-vision</b></td><td>RTSP → YOLO → события, Docker, Telegram, dashboard, метрики</td><td>Python, YOLO, Docker, Prometheus</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>Portal Vedy</b></td><td>Детский мультсериал: сценарий → картинка → голос → сборка, QC</td><td>Python, ComfyUI, TTS, orchestration</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>Opti-Repair</b></td><td>Industrial vision + equipment modules, canonical evidence, read-only bridge</td><td>Python, FastAPI, Node, MongoDB, ClickHouse</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>DeepSeek Agent Pro</b></td><td>AI-агент: планирование, файлы, веб, MCP (Git/Playwright), сессии</td><td>Python, DeepSeek API, MCP</td><td><span class="status private">Private demo</span></td></tr>
+<tr><td><b>Video Pipeline</b></td><td>Сборка/выгрузка видео: YouTube/Rutube/VK, планировщик</td><td>Python, ffmpeg, API uploaders</td><td><span class="status private">Supporting</span></td></tr>
+<tr><td><b>Remote Expert</b></td><td>AR-платформа цифровых обходов и удалённой экспертизы для промплощадок</td><td>WebRTC/LiveKit, Android AR, on-prem</td><td><span class="status nda">NDA</span></td></tr>
+</tbody></table>
+</section>
+
+<section>
+<h2>Свернуто / не отдельные проекты</h2>
+<table class="projects-table">
+<thead><tr><th>Проект</th><th>Почему</th><th>Статус</th></tr></thead>
+<tbody>
+<tr><td>Vibro Stack v1–v4</td><td>Итерации вибродиагностики; вошли в Vibro Diagnostics</td><td><span class="status archive">Folded</span></td></tr>
+<tr><td>Nordicore worktrees</td><td>Рабочие копии одного репозитория, не продукты</td><td><span class="status archive">Archive</span></td></tr>
+<tr><td>fish-speech, predictive-maintenance-mcp</td><td>Upstream forks, не свои проекты</td><td><span class="status archive">Fork</span></td></tr>
+<tr><td>portal-vedy remote</td><td>Требует починки remote; проект остаётся private demo</td><td><span class="status archive">Needs fix</span></td></tr>
+</tbody></table>
+</section>
+
+<section style="padding-bottom:60px"><p class="small">Обновлено 2026-12-06. Полная карта: <a href="https://github.com/veless222/project-atlas">project-atlas</a>.</p></section>
+</main>
+<footer><div class="wrap">© 2026 veless222 · portfolio</div></footer>
+</body></html>
