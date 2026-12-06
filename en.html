@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NORDEKOR — Industrial AI / agent systems</title>
+<meta name="description" content="Industrial AI and agent systems: human-in-the-loop, MCP, evidence-first diagnostics, vibration diagnostics, language lab, GitHub-native agents.">
+<link rel="icon" href="assets/nordekor-logo.png"><link rel="stylesheet" href="styles.css">
+<style>
+.brand-logo{width:34px;height:34px;border-radius:9px;object-fit:cover;margin-right:10px;vertical-align:middle;border:1px solid var(--line)}
+.hero-en{padding:64px 24px 30px}.hero-en h1{font-size:46px;max-width:980px}.hero-en .lead{max-width:880px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.item{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.item h3{margin:0 0 6px;font-size:18px}.item p{color:var(--muted);font-size:14px;margin:0 0 10px}
+.pub{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}.pub th,.pub td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left}.pub th{background:#101923;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}.pub td{color:#dbe7f3}.pub tr:last-child td{border-bottom:0}
+@media(max-width:800px){.grid3{grid-template-columns:1fr}.hero-en h1{font-size:32px}}
+</style></head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="/"><img class="brand-logo" src="assets/nordekor-logo.png" alt="Nordekor">NORDEKOR<span>· industrial AI</span></a>
+<nav><a href="company.html">What we do</a><a href="apps.html">Apps</a><a href="projects.html">Projects</a><a href="en.html">EN</a><a href="index.html">RU</a></nav></div></header>
+<main>
+<section class="hero-en wrap"><p class="eyebrow">INDUSTRIAL AI · AGENT SYSTEMS · MCP</p>
+<h1>Verifiable AI systems<br>for industry and service</h1>
+<p class="lead">NORDEKOR builds operator-authority layers: the agent does the routine, while dangerous actions pass a human gate. Every conclusion carries evidence; every limitation is stated. Not another chat with a model.</p>
+<div class="actions"><a class="btn primary" href="#flagships">Flagships</a><a class="btn" href="company.html">What we do</a><a class="btn" href="projects.html">All projects</a><a class="btn" href="https://github.com/veless222" target="_blank" rel="noopener">GitHub</a></div></section>
+
+<section id="flagships" class="wrap"><h2>Flagships</h2><div class="grid3">
+<div class="item"><h3>Vibration diagnostics</h3><p>ISO 10816-3, deterministic rules, evidence-first advisory reports. Public sanitized case.</p><a href="https://github.com/veless222/vibro-diagnostics-case">Case study →</a></div>
+<div class="item"><h3>Nordicore Agent</h3><p>Tickets, shifts, jobs, human-gate, MCP, trace/evidence. Public schematic + capability map; code private.</p><a href="https://github.com/veless222/nordicore-agent-case">Case study →</a></div>
+<div class="item"><h3>Grok → DeepSeek Bridge</h3><p>Issue → GitHub Actions → DeepSeek → tests → PR. Path allowlist, fail-closed. 9 tests, v1.0.0.</p><a href="https://github.com/veless222/grok-deepseek-bridge">Code →</a></div>
+<div class="item"><h3>Language Lab</h3><p>Two truth domains: normative Russian and interpretive Bukvitsa. SFT/LoRA, IAA, provenance. Public sanitized case.</p><a href="https://github.com/veless222/language-lab-case">Case study →</a></div>
+</div></section>
+
+<section class="wrap"><h2>What we build</h2><div class="grid3">
+<div class="item"><h3>Operator authority</h3><p>Tickets, shifts, jobs, approvals, trace. Work does not disappear in chat.</p></div>
+<div class="item"><h3>Industrial diagnostics</h3><p>Vibration screening, CAN/OBD/UDS gateway, vision events. Read-only by default; no OT-write without a separate gate.</p></div>
+<div class="item"><h3>Agents & MCP</h3><p>Tool loop, MCP gateway, memory/RAG, local/cloud LLM routing, fail-closed tool policies.</p></div>
+</div></section>
+
+<section class="wrap"><h2>Public vs NDA</h2>
+<table class="pub"><thead><tr><th>Item</th><th>Public</th><th>Private / NDA</th></tr></thead><tbody>
+<tr><td>Bridge</td><td>Code, tests, v1.0.0</td><td>—</td></tr>
+<tr><td>Vibro case</td><td>Sanitized case, PDF, demo data</td><td>Engine, client data</td></tr>
+<tr><td>Agent case</td><td>Schematic, capability map</td><td>Code, clients, metrics</td></tr>
+<tr><td>Language Lab</td><td>Case, UI screenshots, PDF</td><td>Code, data, weights</td></tr>
+</tbody></table></section>
+
+<section class="wrap"><h2>Verified facts, not marketing</h2>
+<table class="pub"><thead><tr><th>Fact</th><th>Value</th></tr></thead><tbody>
+<tr><td>Bridge tests</td><td>9 passed; release v1.0.0</td></tr>
+<tr><td>Language Lab SFT</td><td>504 lines; 79 words; 34/34 archetypes</td></tr>
+<tr><td>Triad / eval</td><td>Qwen2.5-3B, ~200 steps × 3; 0.852 internal eval (not an external benchmark)</td></tr>
+</tbody></table><p class="small" style="color:var(--muted);font-size:12px">ROI, savings, uptime and client metrics are <b>not disclosed</b>.</p></section>
+
+<section class="wrap" style="padding-bottom:50px"><h2>Contact</h2><p><a class="btn primary" href="https://nordicore.ru/" target="_blank" rel="noopener">nordicore.ru</a> <a class="btn" href="https://t.me/nordekor" target="_blank" rel="noopener">Telegram @nordekor</a> <a class="btn" href="https://github.com/veless222" target="_blank" rel="noopener">GitHub</a></p></section>
+</main>
+<footer><div class="wrap">© 2026 NORDEKOR · industrial AI · <a href="index.html">RU</a></div></footer>
+</body></html>

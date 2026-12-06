@@ -35,12 +35,13 @@
 .principles div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
 .principles h3{margin:0 0 5px;font-size:16px}.principles p{margin:0;color:var(--muted);font-size:14px}
 .not{margin:14px 0 0;padding:14px 16px;border:1px solid #3a2712;background:#21180e;border-radius:12px;color:#f6d7a7;font-size:14px}
+.pub-table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13px}.pub-table th,.pub-table td{border-bottom:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}.pub-table th{background:#101923;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}.pub-table td{color:#dbe7f3}.pub-table tr:last-child td{border-bottom:0}
 @media(max-width:800px){.detail-grid,.screens,.principles{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.about-hero h1{font-size:32px}}
 </style>
 </head>
 <body>
 <header class="nav"><div class="wrap"><a class="brand" href="/"><img class="brand-logo" src="assets/nordekor-logo.png" alt="Nordekor">NORDEKOR<span>· industrial AI</span></a>
-<nav><a href="company.html">Что делаем</a><a href="apps.html">Приложения</a><a href="index.html#cases">Кейсы</a><a href="projects.html">Все проекты</a><a href="index.html#contact">Контакты</a></nav></div></header>
+<nav><a href="company.html">Что делаем</a><a href="apps.html">Приложения</a><a href="index.html#cases">Кейсы</a><a href="projects.html">Все проекты</a><a href="index.html#contact">Контакты</a><a href="en.html">EN</a></nav></div></header>
 
 <main>
 <section class="about-hero wrap">
@@ -89,6 +90,43 @@
 
 </section>
 
+
+<section id="audience" class="wrap">
+<h2>Для кого</h2>
+<div class="detail-grid">
+  <div class="detail"><h3>CTO / техлид</h3><p>Смотреть: bridge (код, 9 тестов, release), схема агента и capability map. Вопросы: tool loop, MCP, trace, human-gate.</p></div>
+  <div class="detail"><h3>Промышленный заказчик</h3><p>Смотреть: вибро-кейс, agent case, tablet cockpit. Границы: advisory, read-only, no OT-write, пилот без autopilot.</p></div>
+  <div class="detail"><h3>HR</h3><p>Смотреть: 4 флагмана, стек, живой сайт. Без выдуманных метрик и клиентских имён.</p></div>
+</div>
+</section>
+
+<section id="public" class="wrap">
+<h2>Что публично / что NDA</h2>
+<table class="pub-table">
+<thead><tr><th>Проект</th><th>Публично</th><th>Private / NDA</th></tr></thead>
+<tbody>
+<tr><td><b>Grok → DeepSeek Bridge</b></td><td>код, 9 тестов, v1.0.0</td><td>—</td></tr>
+<tr><td><b>Vibro Diagnostics</b></td><td>sanitized case, PDF, demo data</td><td>движок, реальные данные</td></tr>
+<tr><td><b>Nordicore Agent</b></td><td>схема, capability map, case</td><td>код, клиенты, метрики</td></tr>
+<tr><td><b>Language Lab</b></td><td>case, UI screenshots, PDF</td><td>код, данные, веса</td></tr>
+<tr><td><b>Mobile / Object Scan / Remote Expert</b></td><td>только описание</td><td>demo/NDA</td></tr>
+</tbody></table>
+<p class="footnote">Правило: не публикуем клиентский брендинг, реальные данные, ключи, внутренние URL и персональные данные.</p>
+</section>
+
+<section id="metrics" class="wrap">
+<h2>Метрики без маркетинга</h2>
+<table class="pub-table">
+<thead><tr><th>Факт</th><th>Значение</th><th>Как читать</th></tr></thead>
+<tbody>
+<tr><td>Bridge tests</td><td><b>9</b></td><td>публичные тесты, release v1.0.0</td></tr>
+<tr><td>Language Lab SFT</td><td><b>504</b> строки</td><td>внутренний корпус</td></tr>
+<tr><td>Language Lab корпус</td><td><b>79</b> слов · <b>34/34</b> архетипа</td><td>внутренняя разметка</td></tr>
+<tr><td>Triad / eval</td><td>Qwen2.5-3B · ~200 steps × 3 · <b>0.852</b></td><td>внутренняя метрика, не внешний бенчмарк</td></tr>
+<tr><td>Vibro demo</td><td>RMS 3.8 · ISO C · 118 Гц</td><td>синтетические demo-данные</td></tr>
+</tbody></table>
+<p class="footnote">ROI, экономия, uptime, число клиентов и реальные данные — <b>Нет данных / NDA</b>, не публикуем.</p>
+</section>
 <section class="wrap">
 <h2>Принципы</h2>
 <div class="principles">
