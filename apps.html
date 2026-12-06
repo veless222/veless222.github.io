@@ -9,7 +9,7 @@
 .brand-logo{width:34px;height:34px;border-radius:9px;object-fit:cover;margin-right:10px;vertical-align:middle;border:1px solid var(--line)}
 .apps-hero{padding:56px 24px 20px}.apps-hero h1{font-size:44px;max-width:900px}.apps-hero .lead{max-width:850px}
 .app-row{display:grid;grid-template-columns:330px 1fr;gap:26px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0}
-.app-row.rev{grid-template-columns:1fr 330px}.app-row.rev .phone-wrap{order:2}
+.app-row.rev{grid-template-columns:1fr 330px}.app-row.tablet-row{grid-template-columns:640px 1fr}.app-row.rev .phone-wrap{order:2}
 .phone-wrap{display:flex;justify-content:center}
 .phone{position:relative;width:270px;height:540px;border:9px solid #1d2a36;border-radius:44px;background:#050b10;box-shadow:0 24px 60px #00000088;overflow:hidden;flex:0 0 auto}
 .phone:before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:86px;height:22px;background:#050b10;border-radius:12px;z-index:2}
@@ -23,7 +23,7 @@
 .two-apps{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
 .mini-app{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.mini-app h3{margin:0 0 6px;font-size:20px}.mini-app p{color:var(--muted);font-size:14px;margin:0 0 10px}
 .footnote{color:var(--muted);font-size:12px;margin-top:18px}
-@media(max-width:850px){.app-row,.app-row.rev{grid-template-columns:1fr}.tablet{width:100%;height:auto;aspect-ratio:4/3}.app-row.rev .phone-wrap{order:0}.phone{width:230px;height:460px}.two-apps{grid-template-columns:1fr}.apps-hero h1{font-size:32px}}
+@media(max-width:850px){.app-row,.app-row.rev,.app-row.tablet-row{grid-template-columns:1fr}.tablet{width:100%;height:auto;aspect-ratio:4/3}.app-row.rev .phone-wrap{order:0}.phone{width:230px;height:460px}.two-apps{grid-template-columns:1fr}.apps-hero h1{font-size:32px}}
 </style>
 </head>
 <body>
@@ -62,7 +62,7 @@
 
 <section class="wrap">
 <h2>Агент и Console</h2>
-<div class="app-row">
+<div class="app-row tablet-row">
   <div class="phone-wrap"><div class="tablet"><img src="assets/app-agent-tablet.png" alt="Планшет оператора — рабочее место"></div></div>
   <div class="app-copy">
     <p class="eyebrow" style="color:#4da3ff">Nordicore Agent · планшет оператора</p>
