@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NORDCORE — интерфейсы</title>
+<meta name="description" content="Веб-интерфейсы NORDCORE: витрина завода, консоль оператора, брендовые демо-страницы.">
+<style>
+  :root{
+    --bg:#0b0f16; --panel:#121826; --panel-2:#0f1522; --border:#26324a; --text:#e8eef7;
+    --muted:#93a1b8; --accent:#3f7cf4; --accent-2:#2bb3a3; --radius:14px;
+    --font:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.5}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--border);background:rgba(11,15,22,.9);position:sticky;top:0;backdrop-filter:blur(8px)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px}
+  .brand{color:var(--text);text-decoration:none;font-weight:700;letter-spacing:.02em}
+  .brand span{color:var(--muted);font-weight:400;font-size:.85em;margin-left:6px}
+  nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.92rem}
+  nav a:hover,nav a[aria-current]{color:var(--text)}
+  main{padding:44px 0 64px}
+  h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 8px;letter-spacing:-.02em}
+  .lead{color:var(--muted);max-width:62ch;margin:0 0 32px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+  .card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .tag{display:inline-block;font:600 .72rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-2);border:1px solid rgba(43,179,163,.35);background:rgba(43,179,163,.08);border-radius:999px;padding:5px 9px;margin-bottom:12px;width:fit-content}
+  .card h2{font-size:1.12rem;margin:0 0 8px}
+  .card p{color:var(--muted);font-size:.94rem;margin:0 0 16px;flex:1}
+  .open{color:var(--accent);font-weight:600;font-size:.92rem}
+  .open::after{content:" →"}
+  footer{border-top:1px solid var(--border);color:var(--muted);font-size:.86rem;padding:20px 0}
+  footer a{color:var(--muted)}
+  .note{color:var(--muted);font-size:.84rem;margin-top:26px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/">NORDCORE<span>· industrial AI</span></a>
+    <nav>
+      <a href="/">Главная</a>
+      <a href="/interfaces/" aria-current="page">Интерфейсы</a>
+      <a href="https://github.com/veless222" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Веб-интерфейсы NORDCORE</h1>
+  <p class="lead">Статические витрины интерфейсов: операторская HMI завода, консоль агента и брендовые демо-страницы. Всё открывается без установки и без бэкенда — данные демонстрационные.</p>
+
+  <div class="grid">
+    <a class="card" href="/plant/">
+      <span class="tag">HMI · завод · 2026</span>
+      <h2>Nordecor · Смена под контролем</h2>
+      <p>Операторская витрина завода: смена, инциденты, статусы линий. Бренд Nordecor, палитра Росатом, read-only.</p>
+      <span class="open">Открыть витрину</span>
+    </a>
+
+    <a class="card" href="/console/">
+      <span class="tag">Console · демо-данные</span>
+      <h2>Nordicore Ops Console</h2>
+      <p>Плотная консоль оператора: обзор, заявки, контент, деньги, реклама, SLO и аудит. Демо-снимок с синтетическими данными.</p>
+      <span class="open">Открыть консоль</span>
+    </a>
+
+    <a class="card" href="/demo/">
+      <span class="tag">Демо-страницы · бренд</span>
+      <h2>Брендовые демо-страницы</h2>
+      <p>Экспериментальные экраны бренда: final-demo, industrial-chat, shift-cockpit, UI canon и другие.</p>
+      <span class="open">Открыть демо</span>
+    </a>
+  </div>
+
+  <p class="note">Все страницы read-only и не подключаются к продакшн-данным. Внутренние контуры доступны только через защищённые каналы.</p>
+</main>
+<footer>
+  <div class="wrap">NORDCORE · <a href="/">nordicore.ru</a> · <a href="https://github.com/veless222">GitHub</a></div>
+</footer>
+</body>
+</html>

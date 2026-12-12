@@ -1,0 +1,136 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>NORDECORE — live look</title>
+<style>
+@font-face{font-family:"Unbounded Black";src:url("fonts/unbounded-black.ttf") format("truetype");font-weight:900}
+:root{--bg:#070C14;--panel:#0B1220;--card:#121B2B;--line:#2A3648;--line2:#1C2637;--text:#E8EEF6;--muted:#8A97A8;--teal:#2EC4B6;--amber:#F5A623;--red:#E5484D;--green:#3DD68C;--blue:#6EA8FE;--grid:rgba(110,168,254,.05)}
+body.light{--bg:#EEF3F8;--panel:#F5F8FC;--card:#FFFFFF;--line:#D7E0EA;--line2:#E6EDF5;--text:#0B1220;--muted:#5E6B7D;--teal:#0F766E;--amber:#B45309;--red:#B91C1C;--green:#15803D;--blue:#1D4ED8;--grid:rgba(29,78,216,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:400 14px/1.45 "Noto Sans","DejaVu Sans",sans-serif;transition:background .3s,color .3s}
+.wrap{max-width:1240px;margin:0 auto;padding:26px 24px 40px}
+.small{font:500 10px "DejaVu Sans Mono";letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+h1{font:900 36px/1.05 "Unbounded Black",sans-serif;letter-spacing:-.02em;margin:8px 0 4px}.lead{color:var(--muted);margin:0 0 18px}
+.controls{position:fixed;right:16px;top:12px;z-index:20;display:flex;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:6px}
+.controls button{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:2px;padding:6px 10px;font:500 11px "DejaVu Sans Mono";cursor:pointer}
+.controls button.on{border-color:var(--teal);color:var(--teal)}
+.brandhead{position:relative;display:flex;align-items:center;gap:18px;padding:20px;border:1px solid var(--line);border-radius:4px;background:linear-gradient(180deg,var(--panel),var(--card));overflow:hidden}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+.scan{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 0,transparent 45%,rgba(46,196,182,.05) 50%,transparent 55%,transparent 100%);animation:scan 9s linear infinite}
+@keyframes scan{from{transform:translateX(-60%)}to{transform:translateX(60%)}}
+body.no-motion .scan{animation:none;opacity:0}
+.mark{width:70px;height:70px;position:relative}.word{font:900 42px/1 "Unbounded Black",sans-serif;letter-spacing:-.02em;text-transform:uppercase;position:relative}.word b{color:var(--teal)}.tag{color:var(--muted);font-size:12px;position:relative}
+.panel{position:relative;border:1px solid var(--line);border-radius:4px;background:var(--panel);padding:16px;overflow:hidden;margin-top:14px}
+.corner{position:absolute;right:12px;top:8px;width:110px;height:110px;opacity:.05;pointer-events:none;animation:slowspin 120s linear infinite}
+@keyframes slowspin{to{transform:rotate(360deg)}} body.no-motion .corner{animation:none}
+.topline{position:relative;display:flex;align-items:center;gap:10px;margin-bottom:10px}.topline svg{width:30px;height:30px}.topline .w{font:900 16px "Unbounded Black",sans-serif;letter-spacing:-.01em;text-transform:uppercase}.topline b{color:var(--teal)}.topline .right{margin-left:auto;display:flex;gap:8px;align-items:center;font:500 10px "DejaVu Sans Mono";color:var(--muted)}
+.hdr{position:relative;display:flex;justify-content:space-between;align-items:center;border-left:3px solid var(--teal);padding-left:12px}
+.avatar{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:600 12px "Noto Sans";background:var(--card)}
+.hdr h2{font:600 18px "Noto Sans";margin:0 0 3px}.muted{color:var(--muted);font-size:12px}.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:2px;padding:4px 7px;font:500 9px "DejaVu Sans Mono";background:var(--card)}.pill.ok{color:var(--teal);border-color:color-mix(in srgb,var(--teal) 45%,transparent)}.pill.warn{color:var(--amber);border-color:color-mix(in srgb,var(--amber) 45%,transparent)}.pill.bad{color:var(--red);border-color:color-mix(in srgb,var(--red) 45%,transparent)}
+.led{width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px color-mix(in srgb,var(--teal) 20%,transparent);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}body.no-motion .led{animation:none}
+/* northline */
+.north{position:relative;height:44px;margin-top:12px}.north .line{position:absolute;left:0;right:0;top:18px;height:2px;background:var(--line)}.north .fill{position:absolute;left:0;top:18px;height:2px;background:var(--teal);transition:width .8s linear}.north .risk{position:absolute;top:16px;height:6px;background:repeating-linear-gradient(90deg,var(--amber) 0 6px,transparent 6px 10px);transition:left .8s linear}.north .dot{position:absolute;top:12px;width:14px;height:14px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 20%,transparent);transform:translateX(-50%);transition:left .8s linear}.north .now{position:absolute;top:-4px;font:500 9px "DejaVu Sans Mono";color:var(--teal);transform:translateX(-50%)}.north .tick{position:absolute;top:12px;width:1px;height:12px;background:var(--line)}.north .lbl{position:absolute;top:28px;font:500 8px "DejaVu Sans Mono";color:var(--muted);transform:translateX(-50%)}
+.row{display:grid;grid-template-columns:1.45fr 1fr;gap:10px;margin-top:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:12px;position:relative}.card h3{font:600 12px "Noto Sans";margin:0 0 8px;display:flex;justify-content:space-between;align-items:center}.meta{font:500 9px "DejaVu Sans Mono";color:var(--muted)}
+.tl{list-style:none;padding:0;margin:0}.tl li{display:flex;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:12px;align-items:center}.tl time{font:500 9px "DejaVu Sans Mono";color:var(--muted);min-width:40px}.tl .t{color:var(--muted);font-size:10px;margin-left:auto}
+.action{border-left:2px solid var(--amber);padding:8px 10px;background:color-mix(in srgb,var(--amber) 4%,transparent);border-radius:2px;margin-bottom:6px}.action .t{font-weight:600;font-size:12px}.action .m{font:500 9px "DejaVu Sans Mono";color:var(--muted);margin-top:2px}
+.spark{width:100%;height:28px;margin-top:4px}.spark path{stroke:var(--teal);fill:none;stroke-width:1.4;stroke-dasharray:240;stroke-dashoffset:240;animation:draw 2.4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}body.no-motion .spark path{animation:none;stroke-dashoffset:0}
+.bars{display:grid;gap:5px;margin-top:6px}.bar{height:5px;background:var(--line2);border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal);width:0;animation:grow 1.2s ease forwards}.bar.amber i{background:var(--amber)}.bar.blue i{background:var(--blue)}
+@keyframes grow{to{width:var(--w)}}body.no-motion .bar i{width:var(--w);animation:none}
+.gauge{width:74px;height:74px;position:relative;flex:0 0 auto}.gauge svg{transform:rotate(-90deg)}.gauge .val{position:absolute;inset:0;display:grid;place-items:center;font:600 14px "DejaVu Sans Mono"}
+.gauge circle.track{stroke:var(--line2);fill:none;stroke-width:6}.gauge circle.val2{stroke:var(--amber);fill:none;stroke-width:6;stroke-dasharray:188;stroke-dashoffset:60;animation:ring 1.4s ease forwards}
+@keyframes ring{from{stroke-dashoffset:188}}body.no-motion .gauge circle.val2{animation:none;stroke-dashoffset:60}
+.hand{border-color:color-mix(in srgb,var(--teal) 45%,var(--line));background:color-mix(in srgb,var(--teal) 5%,var(--card))}.check{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:5px 0;font-size:12px;align-items:center}.check b{font-family:"DejaVu Sans Mono";font-size:11px}.copy{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:2px;padding:2px 6px;font:500 8px "DejaVu Sans Mono";cursor:pointer}
+.prodrow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}.prod{border:1px solid var(--line);border-radius:4px;background:var(--panel);padding:10px}.prod svg{width:24px;height:24px;margin-bottom:6px}.prod .n{font:900 11px "Unbounded Black",sans-serif}.prod .s{font:500 8px "DejaVu Sans Mono";color:var(--muted);margin-top:3px}
+.lightpanel{--panel:#F5F8FC;--card:#FFFFFF;--line:#D7E0EA;--line2:#E6EDF5;--text:#0B1220;--muted:#5E6B7D;--teal:#0F766E;--amber:#B45309;--red:#B91C1C;--green:#15803D;--blue:#1D4ED8;background:#F5F8FC;color:#0B1220;border-color:#D7E0EA}.lightpanel .card{background:#fff;border-color:#D7E0EA}.lightpanel .muted{color:#5E6B7D}.lightpanel .north .line{background:#D7E0EA}.lightpanel .north .fill{background:#0F766E}.lightpanel .north .dot{background:#0F766E}.lightpanel .pill.ok{color:#0F766E}.lightpanel .hdr{border-color:#0F766E}
+.footer{margin-top:18px;border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font:500 9px "DejaVu Sans Mono"}
+
+/* ===== MORE ALIVE ===== */
+.particles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.particles i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--teal);opacity:.16;animation:floaty linear infinite}
+@keyframes floaty{0%{transform:translateY(20px);opacity:0}20%{opacity:.22}100%{transform:translateY(-120px);opacity:0}}
+.march{animation:march 1.6s linear infinite}
+@keyframes march{to{background-position:24px 0}}
+.north .dot::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid var(--teal);opacity:.35;animation:halo 2.2s ease-out infinite}
+@keyframes halo{0%{transform:scale(.6);opacity:.5}100%{transform:scale(2.2);opacity:0}}
+.comet{position:absolute;top:16px;height:5px;width:70px;background:linear-gradient(90deg,transparent,var(--teal));filter:blur(1.5px);opacity:.55;animation:comet 5s linear infinite}
+@keyframes comet{from{left:-12%}to{left:112%}}
+.handprog{height:4px;background:var(--line2);border-radius:2px;overflow:hidden;margin-top:9px}
+.handprog i{display:block;height:100%;background:var(--teal);width:76%;animation:breathe 3s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.55;width:70%}}
+.ticker{display:flex;align-items:center;gap:8px;font:500 9px "DejaVu Sans Mono";color:var(--muted);margin-top:8px;flex-wrap:wrap}
+.ticker b{color:var(--teal);font-weight:500}
+.feed li.enter{animation:slideIn .55s ease}
+@keyframes slideIn{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:none}}
+.bar i{animation:grow 1.2s ease forwards,breatheBar 2.8s ease-in-out infinite 1.2s}
+@keyframes breatheBar{50%{opacity:.65}}
+.gauge circle.val2{animation:ring 1.4s ease forwards,ringPulse 2.4s ease-in-out infinite 1.4s}
+@keyframes ringPulse{50%{opacity:.55}}
+body.no-motion *{animation:none!important;transition:none!important}
+</style></head><body><div class="controls"><button id="theme">☾/☀ theme</button><button id="motion" class="on">motion: on</button></div>
+<div class="wrap">
+<div class="small">NORDECORE · LIVE LOOK · A · 14.11.2026</div><h1>Живой NordeCore</h1><p class="lead">More detail + motion: Northline движется, live-LED, sparkline, gauge, countdown, темы dark/light.</p>
+<div class="brandhead"><div class="gridbg"></div><div class="scan"></div><div class="particles" id="particles"></div>
+<svg class="mark" viewBox="0 0 128 128"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="#2EC4B6" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="#E8EEF6"/><rect x="88" y="88" width="16" height="16" fill="#F5A623"/></svg>
+<div><div class="word">NORDE<b>CORE</b></div><div class="tag">North of noise · инструмент ответственности</div></div></div>
+
+<div class="panel"><div class="gridbg"></div><svg class="corner" viewBox="0 0 128 128"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg>
+<div class="topline"><svg viewBox="0 0 128 128"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="var(--teal)" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/><rect x="88" y="88" width="16" height="16" fill="var(--amber)"/></svg><div class="w">NORDE<b>CORE</b></div><div class="right"><span class="led"></span> LIVE · sync 3s</div></div>
+<div class="ticker"><span class="led"></span> <b>LIVE</b> · sync <span id="sync">0</span>s · <span id="tickActions">2 actions</span> · <span id="tickInc">1 incident</span> · MTTA <span id="mtta">4м</span></div>
+<div class="hdr"><div style="display:flex;gap:10px;align-items:center"><div class="avatar">ИА</div><div><div class="small">DAY · 06:00–14:00 · MSK · смена #D-114</div><h2>Иванов А. · участок 3 · осталось <span id="remain">4 ч 12 мин</span></h2><div class="muted">передаёт: Петров · evidence 0 · MTTA 4м</div></div></div><div class="pills"><span class="pill ok">✓ running</span><span class="pill warn">! 2 требуют решения</span><span class="pill bad">1 инцидент</span></div></div>
+<div class="north"><div class="comet"></div><div class="now" id="now">09:48</div><div class="line"></div><div class="fill" id="fill" style="width:48%"></div><div class="risk march" id="risk" style="left:64%;width:18%"></div><div class="dot" id="dot" style="left:48%"></div>
+<div class="tick" style="left:0"></div><div class="lbl" style="left:0">06:00</div><div class="tick" style="left:50%"></div><div class="lbl" style="left:50%">10:00</div><div class="tick" style="left:100%"></div><div class="lbl" style="left:100%">14:00</div></div>
+<div class="row">
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="card"><h3>Лента событий <span class="meta">live</span></h3><ul class="tl" id="feed"><li><time>08:10</time>сигнал · вибрация насоса 7<span class="t">VZOR</span></li><li><time>08:15</time>подтверждено · digest 4bdcf9…<span class="t">+5м</span></li><li><time>08:20</time>наряд создан · INC-42<span class="t">owner ИА</span></li></ul></div>
+<div class="card"><h3>Открытые действия <span class="meta">2</span></h3><div class="action"><div class="t">create_ticket(наряд · подшипник)</div><div class="m">write · owner Иванов · due 12:00 · digest 8c1f…</div></div><div class="action" style="border-color:var(--blue);background:color-mix(in srgb,var(--blue) 4%,transparent)"><div class="t">check_sensor(датчик B)</div><div class="m">read · owner Петров · due 13:00</div></div></div>
+<div class="card"><h3>Evidence <span class="meta">verified</span></h3><div>Вибрация насоса 7 — норма</div><div class="muted" style="margin-top:2px">sha256:4bdcf91c533fe417… · <button class="copy" onclick="navigator.clipboard&&navigator.clipboard.writeText('4bdcf91c533fe417')">copy</button></div><svg class="spark" viewBox="0 0 240 28"><path id="spark" d="M0 18 L14 12 L28 20 L42 8 L56 16 L70 6 L84 18 L98 10 L112 22 L126 12 L140 16 L154 4 L168 18 L182 10 L196 20 L210 8 L224 16 L240 12"/></svg></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="card hand"><h3>Handover <span class="meta" id="handcount">через 18 мин</span></h3><div class="muted">Иванов → Петров</div><div class="check"><span>открытые действия</span><b style="color:var(--amber)">2</b></div><div class="check"><span>незакрытые инциденты</span><b style="color:var(--red)">1</b></div><div class="check"><span>evidence непроверенных</span><b style="color:var(--teal)">0</b></div><div class="handprog"><i id="handbar"></i></div></div>
+<div class="card" style="display:flex;gap:12px;align-items:center"><div class="gauge"><svg viewBox="0 0 74 74"><circle class="track" cx="37" cy="37" r="30"/><circle class="val2" cx="37" cy="37" r="30"/></svg><div class="val" id="riskval">0.32</div></div><div><h3 style="margin:0 0 4px">Risk score</h3><div class="muted">2 действия · 1 инцидент</div><div class="bars"><div class="bar"><i style="--w:64%"></i></div><div class="bar amber"><i style="--w:38%"></i></div><div class="bar blue"><i style="--w:22%"></i></div></div></div></div>
+<div class="card"><h3>Approval <span class="meta">waiting</span></h3><div class="muted">create_ticket · nonce 8f3a… · expiry <span id="expiry">04:59</span></div><div style="margin-top:8px;display:flex;gap:6px"><span class="pill ok" style="cursor:pointer">Allow once</span><span class="pill" style="cursor:pointer">Reject</span></div></div>
+</div></div></div>
+
+<div class="prodrow"><div class="prod"><svg viewBox="0 0 128 128"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><div class="n">NORDECORE</div><div class="s">AUTONOMY PLANE</div></div><div class="prod"><svg viewBox="0 0 128 128"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><div class="n">NORDECORE</div><div class="s">PLANT</div></div><div class="prod"><svg viewBox="0 0 128 128"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><div class="n">NORDECORE</div><div class="s">VZOR</div></div><div class="prod"><svg viewBox="0 0 128 128"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><div class="n">NORDECORE</div><div class="s">KAL</div></div></div>
+
+<div class="panel lightpanel"><div class="gridbg" style="background-image:linear-gradient(rgba(29,78,216,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(29,78,216,.06) 1px,transparent 1px)"></div>
+<div class="topline"><svg viewBox="0 0 128 128"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="#0F766E" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="#0B1220"/><rect x="88" y="88" width="16" height="16" fill="#B45309"/></svg><div class="w">NORDE<b style="color:#0F766E">CORE</b></div><div class="right" style="color:#5E6B7D">DAY SHIFT · LIGHT</div></div>
+<div class="hdr" style="margin-top:10px"><div style="display:flex;gap:10px;align-items:center"><div class="avatar" style="border-color:#D7E0EA">ИА</div><div><div class="small" style="color:#5E6B7D">DAY · 06:00–14:00</div><h2>Иванов А. · участок 3</h2><div class="muted">осталось 4 ч 12 мин</div></div></div><span class="pill ok">✓ running</span></div>
+<div class="north"><div class="now" style="color:#0F766E">09:48</div><div class="line"></div><div class="fill" style="width:48%;background:#0F766E"></div><div class="risk"></div><div class="dot" style="background:#0F766E"></div><div class="tick" style="left:0"></div><div class="lbl" style="left:0">06:00</div><div class="tick" style="left:50%"></div><div class="lbl" style="left:50%">10:00</div><div class="tick" style="left:100%"></div><div class="lbl" style="left:100%">14:00</div></div>
+<div class="row"><div class="card"><h3>Evidence · verified</h3><div>Вибрация насоса 7 — норма</div><div class="muted" style="margin-top:3px">sha256:4bdcf91c…</div></div><div class="card"><h3>Принять смену</h3><div class="muted">чек-лист полон · 0 непроверенных</div></div></div></div>
+<div class="footer">NORDECORE · Polaris · Heavy N + Unbounded Black · Northline live · motion toggle · dark/light</div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+$('#theme').onclick=()=>{document.body.classList.toggle('light');$('#theme').classList.toggle('on',document.body.classList.contains('light'));};
+$('#motion').onclick=()=>{document.body.classList.toggle('no-motion');const off=document.body.classList.contains('no-motion');$('#motion').textContent='motion: '+(off?'off':'on');$('#motion').classList.toggle('on',!off);};
+// particles
+const pc=$('#particles'); if(pc){for(let i=0;i<18;i++){const d=document.createElement('i');d.style.left=(Math.random()*100)+'%';d.style.top=(60+Math.random()*40)+'%';d.style.animationDuration=(5+Math.random()*7)+'s';d.style.animationDelay=(-Math.random()*8)+'s';pc.appendChild(d);}}
+// time simulation: 1 min per 1.4s
+let mins=9*60+48; const start=Date.now();
+function tick(){const el=(Date.now()-start)/1000;let cur=9*60+48+el/1.4;
+ const hh=String(Math.floor(cur/60)).padStart(2,'0'),mm=String(Math.floor(cur%60)).padStart(2,'0');
+ $('#now').textContent=hh+':'+mm; const pct=Math.min(100,Math.max(0,(cur-6*60)/(8*60)*100));
+ $('#dot').style.left=pct+'%'; $('#fill').style.width=pct+'%'; $('#risk').style.left=Math.min(94,pct+16)+'%';
+ const left=14*60-cur; $('#remain').textContent=Math.floor(left/60)+' ч '+String(Math.floor(left%60)).padStart(2,'0')+' мин';
+ const hleft=Math.max(0,18-Math.floor(el/90)); $('#handcount').textContent='через '+hleft+' мин';
+ if($('#handbar')) $('#handbar').style.width=Math.min(100,(hleft/18)*100)+'%';
+ if($('#expiry')){const e=300-Math.floor(el);$('#expiry').textContent=String(Math.floor(e/60)).padStart(2,'0')+':'+String(e%60).padStart(2,'0');}
+}
+setInterval(tick,180); tick();
+// sync + risk values
+let sync=0; setInterval(()=>{sync=(sync+1)%9;$('#sync').textContent=sync;},1000);
+let rm=0.32; setInterval(()=>{rm=Math.min(.4,Math.max(.24,rm+(Math.random()-.5)*.03));$('#riskval').textContent=rm.toFixed(2);},2200);
+let mtta=4; setInterval(()=>{mtta=Math.max(2,Math.min(9,mtta+(Math.random()>.5?1:-1)));$('#mtta').textContent=mtta+'м';},5000);
+// sparkline morph
+function randPath(){let d='M0 '+(14+Math.random()*8).toFixed(0);for(let x=12;x<=240;x+=12)d+=' L'+x+' '+(6+Math.random()*16).toFixed(0);return d;}
+setInterval(()=>{const p=$('#spark');if(p&&!document.body.classList.contains('no-motion'))p.setAttribute('d',randPath());},1400);
+// rotating live events
+const evPool=[
+ ['08:10','сигнал · вибрация насоса 7','VZOR'],['08:15','подтверждено · digest 4bdcf9…','+5м'],['08:20','наряд создан · INC-42','owner ИА'],
+ ['08:24','проверка датчика B запущена','read'],['08:27','evidence verified · 4bdcf9…','VZOR'],['08:31','оператор принял смену','handover'],
+ ['08:34','KAL: цитата п.4.2','KAL'],['08:38','риск-скор 0.32','SDL']];
+let evi=0; const feed=$('#feed');
+setInterval(()=>{if(!feed)return; const e=evPool[evi%evPool.length];evi++;
+ const li=document.createElement('li');li.className='enter';li.innerHTML='<time>'+e[0]+'</time>'+e[1]+'<span class="t">'+e[2]+'</span>';
+ feed.prepend(li); if(feed.children.length>4)feed.lastElementChild.remove();},6000);
+</script></body></html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="NordeCore — live brand demo: Heavy N, Unbounded Black, Northline, day-shift light theme.">
+<meta name="theme-color" content="#070C14">
+<link rel="icon" href="logos/brutal-heavy.svg" type="image/svg+xml">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>NORDECORE — live look v2</title>
+<link rel="preload" href="fonts/unbounded-black.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="final-demo-v2.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header wrap">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 128 128" role="img" aria-label="NordeCore">
+      <rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="currentColor" stroke-width="4"/>
+      <path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/>
+      <rect x="88" y="88" width="16" height="16" fill="var(--amber)"/>
+    </svg>
+    <div>
+      <p class="wordmark">NORDE<b>CORE</b></p>
+      <p class="eyebrow" style="margin-top:3px">LIVE LOOK · A · POLARIS</p>
+    </div>
+  </div>
+  <div class="controls" role="group" aria-label="Настройки отображения">
+    <button class="btn" id="themeToggle" type="button" aria-pressed="false" aria-label="Переключить светлую тему">
+      <span id="themeLabel">☾ dark</span>
+    </button>
+    <button class="btn" id="motionToggle" type="button" aria-pressed="true" aria-label="Остановить анимации">
+      <span id="motionLabel">motion: on</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero-panel" aria-labelledby="pageTitle">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="scan" aria-hidden="true"></div>
+    <div class="particles" id="particles" aria-hidden="true"></div>
+    <div class="hero-brand">
+      <svg class="logo" viewBox="0 0 128 128" aria-hidden="true" focusable="false">
+        <rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="#2EC4B6" stroke-width="4"/>
+        <path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="#E8EEF6"/>
+        <rect x="88" y="88" width="16" height="16" fill="#F5A623"/>
+      </svg>
+      <div>
+        <h1 id="pageTitle" class="wordmark" style="font-size:clamp(30px,5vw,44px)">NORDE<b>CORE</b></h1>
+        <p class="hero-tag">North of noise · инструмент ответственности</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="shiftTitle" id="livePanel">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <svg class="logo" aria-hidden="true" focusable="false" viewBox="0 0 128 128" style="position:absolute;right:12px;top:10px;width:108px;height:108px;opacity:.05"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg>
+
+    <div class="panel-head">
+      <svg class="logo" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="var(--teal)" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/><rect x="88" y="88" width="16" height="16" fill="var(--amber)"/></svg>
+      <p class="brand">NORDE<b>CORE</b></p>
+      <div class="panel-meta"><span class="led" aria-hidden="true"></span> LIVE · sync <span id="sync">0</span>s</div>
+    </div>
+
+    <div class="shift">
+      <div class="shift-person">
+        <span class="avatar" aria-hidden="true">ИА</span>
+        <div>
+          <p class="eyebrow" id="shiftTitle">DAY · 06:00–14:00 · MSK · смена #D-114</p>
+          <h2>Иванов А. · участок 3 · осталось <span id="remain">4 ч 12 мин</span></h2>
+          <p class="meta">передаёт: Петров · evidence 0 · MTTA <span id="mtta">4м</span></p>
+        </div>
+      </div>
+      <div class="pills" role="group" aria-label="Статус смены">
+        <span class="pill pill--ok">✓ running</span>
+        <span class="pill pill--warn">! 2 требуют решения</span>
+        <span class="pill pill--bad">1 инцидент</span>
+      </div>
+    </div>
+
+    <p class="ticker">
+      <span class="led" aria-hidden="true"></span><b>LIVE</b> · sync <span id="sync2">0</span>s · <span id="tickActions">2 actions</span> · <span id="tickInc">1 incident</span> · MTTA <span id="mtta2">4м</span>
+    </p>
+
+    <div class="north" id="north" role="img" aria-label="Ось смены 06:00–14:00, сейчас 09:48, прошло 48 процентов">
+      <div class="north__comet" aria-hidden="true"></div>
+      <p class="north__now" id="now" aria-hidden="true">09:48</p>
+      <div class="north__track" aria-hidden="true"></div>
+      <div class="north__fill" id="fill" aria-hidden="true"></div>
+      <div class="north__risk" id="risk" aria-hidden="true"></div>
+      <div class="north__dot" id="dot" aria-hidden="true"></div>
+      <div class="north__tick" style="left:0" aria-hidden="true"></div><span class="north__label" style="left:0" aria-hidden="true">06:00</span>
+      <div class="north__tick" style="left:50%" aria-hidden="true"></div><span class="north__label" style="left:50%" aria-hidden="true">10:00</span>
+      <div class="north__tick" style="left:100%" aria-hidden="true"></div><span class="north__label" style="left:100%" aria-hidden="true">14:00</span>
+    </div>
+
+    <div class="content">
+      <div class="col">
+        <section class="card" aria-labelledby="feedTitle">
+          <h3 id="feedTitle">Лента событий <span class="meta-inline">live</span></h3>
+          <ol class="feed" id="feed" role="log" aria-live="off" aria-relevant="additions" aria-label="Лента событий смены">
+            <li><time>08:10</time><span>сигнал · вибрация насоса 7</span><span class="src">VZOR</span></li>
+            <li><time>08:15</time><span>подтверждено · digest 4bdcf9…</span><span class="src">+5м</span></li>
+            <li><time>08:20</time><span>наряд создан · INC-42</span><span class="src">owner ИА</span></li>
+          </ol>
+        </section>
+
+        <section class="card" aria-labelledby="actionsTitle">
+          <h3 id="actionsTitle">Открытые действия <span class="meta-inline">2</span></h3>
+          <ul class="actions">
+            <li class="action"><span class="t">create_ticket(наряд · подшипник)</span><span class="meta">write · owner Иванов · due 12:00 · digest 8c1f…</span></li>
+            <li class="action action--read"><span class="t">check_sensor(датчик B)</span><span class="meta">read · owner Петров · due 13:00</span></li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="evidenceTitle">
+          <h3 id="evidenceTitle">Evidence <span class="meta-inline">verified</span></h3>
+          <div class="evidence-row">
+            <div>
+              <p style="margin:0">Вибрация насоса 7 — норма</p>
+              <p class="meta" style="margin:3px 0 0">sha256:4bdcf91c533fe417… <button class="btn-copy btn" id="copyDigest" type="button" data-copy="4bdcf91c533fe417" aria-label="Скопировать digest evidence">copy</button></p>
+            </div>
+            <svg class="spark" viewBox="0 0 240 28" role="img" aria-label="Сигнал вибрации стабильный, в норме">
+              <path id="spark" d="M0 18 L14 12 L28 20 L42 8 L56 16 L70 6 L84 18 L98 10 L112 22 L126 12 L140 16 L154 4 L168 18 L182 10 L196 20 L210 8 L224 16 L240 12"/>
+            </svg>
+          </div>
+        </section>
+      </div>
+
+      <div class="col">
+        <section class="card handover" aria-labelledby="handoverTitle">
+          <h3 id="handoverTitle">Handover <span class="meta-inline" id="handCount">через 18 мин</span></h3>
+          <p class="meta" style="margin:0 0 4px">Иванов → Петров</p>
+          <div class="check"><span>открытые действия</span><b style="color:var(--amber)">2</b></div>
+          <div class="check"><span>незакрытые инциденты</span><b style="color:var(--red)">1</b></div>
+          <div class="check"><span>evidence непроверенных</span><b style="color:var(--teal)">0</b></div>
+          <div class="progress" aria-hidden="true"><i id="handBar"></i></div>
+        </section>
+
+        <section class="card" aria-labelledby="riskTitle">
+          <h3 id="riskTitle">Risk score</h3>
+          <div class="risk-box">
+            <div class="gauge">
+              <svg viewBox="0 0 74 74" role="img" aria-label="Risk score 0.32 из 1">
+                <circle class="track" cx="37" cy="37" r="30"/>
+                <circle class="value-ring" cx="37" cy="37" r="30"/>
+              </svg>
+              <span class="value" id="riskVal" aria-hidden="true">0.32</span>
+            </div>
+            <div style="min-width:0">
+              <p class="meta" style="margin:0">2 действия · 1 инцидент</p>
+              <div class="bars" aria-hidden="true">
+                <div class="bar"><i style="--w:64%"></i></div>
+                <div class="bar bar--amber"><i style="--w:38%"></i></div>
+                <div class="bar bar--blue"><i style="--w:22%"></i></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="approvalTitle">
+          <h3 id="approvalTitle">Approval <span class="meta-inline">waiting</span></h3>
+          <p class="meta" style="margin:0">create_ticket · nonce 8f3a… · expiry <span id="expiry">04:59</span></p>
+          <div class="approval-actions">
+            <button class="pill pill--ok" type="button" data-approve="allow" aria-label="Одобрить create_ticket один раз (demo)">Allow once</button>
+            <button class="pill" type="button" data-approve="reject" aria-label="Отклонить create_ticket (demo)">Reject</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" aria-label="Продуктовые линии NordeCore">
+    <div class="product"><svg class="logo" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><p class="n">NORDECORE</p><p class="s">AUTONOMY PLANE</p></div>
+    <div class="product"><svg class="logo" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><p class="n">NORDECORE</p><p class="s">PLANT</p></div>
+    <div class="product"><svg class="logo" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><p class="n">NORDECORE</p><p class="s">VZOR</p></div>
+    <div class="product"><svg class="logo" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/></svg><p class="n">NORDECORE</p><p class="s">KAL</p></div>
+  </section>
+
+  <section class="panel panel--light" data-theme="light" aria-labelledby="lightTitle">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="panel-head">
+      <svg class="logo" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="var(--teal)" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/><rect x="88" y="88" width="16" height="16" fill="var(--amber)"/></svg>
+      <p class="brand">NORDE<b>CORE</b></p>
+      <div class="panel-meta">DAY SHIFT · LIGHT</div>
+    </div>
+    <div class="shift">
+      <div class="shift-person">
+        <span class="avatar" aria-hidden="true">ИА</span>
+        <div>
+          <p class="eyebrow" id="lightTitle">DAY · 06:00–14:00 · light</p>
+          <h2>Иванов А. · участок 3</h2>
+          <p class="meta">осталось 4 ч 12 мин</p>
+        </div>
+      </div>
+      <div class="pills"><span class="pill pill--ok">✓ running</span></div>
+    </div>
+    <div class="north" aria-hidden="true">
+      <p class="north__now">09:48</p><div class="north__track"></div><div class="north__fill" style="width:48%"></div><div class="north__dot" style="left:48%"></div>
+      <div class="north__tick" style="left:0"></div><span class="north__label" style="left:0">06:00</span>
+      <div class="north__tick" style="left:50%"></div><span class="north__label" style="left:50%">10:00</span>
+      <div class="north__tick" style="left:100%"></div><span class="north__label" style="left:100%">14:00</span>
+    </div>
+    <div class="content">
+      <section class="card"><h3>Evidence · verified</h3><p style="margin:0">Вибрация насоса 7 — норма</p><p class="meta" style="margin-top:3px">sha256:4bdcf91c…</p></section>
+      <section class="card"><h3>Принять смену</h3><p class="meta" style="margin:0">чек-лист полон · 0 непроверенных</p></section>
+    </div>
+  </section>
+
+  <footer class="footer wrap" style="padding-left:0;padding-right:0">
+    NORDECORE · Polaris · Heavy N + Unbounded Black · Northline · motion toggle · dark/light · WCAG 2.2 AA target
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<script src="final-demo-v2.js" defer></script>
+</body>
+</html>

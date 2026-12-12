@@ -1,0 +1,69 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>NORDECORE — page graphic feature</title>
+<style>
+@font-face{font-family:"Unbounded Black";src:url("fonts/unbounded-black.ttf") format("truetype");font-weight:900}
+:root{--p950:#070C14;--p900:#0B1220;--p800:#121B2B;--s700:#1C2637;--s600:#2A3648;--steel:#8A97A8;--ice:#E8EEF6;--teal:#2EC4B6;--amber:#F5A623;--green:#3DD68C;--blue:#6EA8FE;--red:#E5484D}
+*{box-sizing:border-box}body{margin:0;background:var(--p950);color:var(--ice);font:400 14px/1.45 "Noto Sans","DejaVu Sans",sans-serif}.wrap{max-width:1200px;margin:0 auto;padding:28px}
+.small{font:500 11px "DejaVu Sans Mono";letter-spacing:.12em;color:var(--steel);text-transform:uppercase}h1{font:900 30px/1.1 "Unbounded Black",sans-serif;margin:6px 0 4px;letter-spacing:-.015em}
+.panel{position:relative;border:1px solid var(--s600);border-radius:4px;background:var(--p900);padding:22px;overflow:hidden;margin-bottom:18px}
+.polar{position:absolute;inset:0;pointer-events:none;opacity:.55;background-image:linear-gradient(rgba(110,168,254,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(110,168,254,.05) 1px,transparent 1px);background-size:48px 48px}
+.corner{position:absolute;right:16px;top:12px;width:130px;height:130px;opacity:.05;pointer-events:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px}.brand svg{width:34px;height:34px}.brand .w{font:900 18px "Unbounded Black",sans-serif;letter-spacing:-.01em;text-transform:uppercase}.brand b{color:var(--teal)}
+.hdr{position:relative;display:flex;justify-content:space-between;align-items:center;border-left:3px solid var(--teal);padding-left:14px}.hdr h2{font:600 18px "Noto Sans";margin:0 0 2px}.muted{color:var(--steel);font-size:12px}
+/* NORTHLINE */
+.north{margin:18px 0 4px;position:relative;height:44px}
+.north .line{position:absolute;left:0;right:0;top:18px;height:2px;background:var(--s600)}
+.north .fill{position:absolute;left:0;top:18px;height:2px;background:var(--teal);width:48%}
+.north .risk{position:absolute;left:64%;top:16px;height:6px;width:18%;background:repeating-linear-gradient(90deg,var(--amber) 0 6px,transparent 6px 10px)}
+.north .tick{position:absolute;top:12px;width:1px;height:12px;background:var(--s600)}
+.north .lbl{position:absolute;top:28px;font:500 10px "DejaVu Sans Mono";color:var(--steel);transform:translateX(-50%)}
+.north .dot{position:absolute;top:13px;left:48%;width:12px;height:12px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(46,196,182,.15);transform:translateX(-50%)}
+.north .now{position:absolute;top:-6px;left:48%;font:500 10px "DejaVu Sans Mono";color:var(--teal);transform:translateX(-50%)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font:500 10px "DejaVu Sans Mono";color:var(--steel);margin-top:6px}
+.legend i{display:inline-block;width:18px;height:2px;background:var(--teal);margin-right:6px;vertical-align:middle}.legend .am{background:var(--amber)}
+/* tick rule */
+.rule{display:flex;align-items:center;gap:10px;margin:18px 0 10px}.rule .t{font:600 13px "Noto Sans"}.rule .ticks{flex:1;height:9px;background:repeating-linear-gradient(90deg,var(--s600) 0 1px,transparent 1px 12px);opacity:.7}
+/* cards */
+.row{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}.card{background:var(--p800);border:1px solid var(--s600);border-radius:4px;padding:14px}.card h3{font:600 13px "Noto Sans";margin:0 0 8px;color:var(--ice)}.tl{list-style:none;padding:0;margin:0}.tl li{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed var(--s600);font-size:13px}.tl time{font:500 10px "DejaVu Sans Mono";color:var(--steel);min-width:44px}.pill{display:inline-flex;gap:6px;border:1px solid var(--s600);border-radius:2px;padding:4px 8px;font:500 10px "DejaVu Sans Mono"}.pill.warn{color:var(--amber);border-color:#6b4d14}.pill.ok{color:var(--teal);border-color:#1e5f59}
+/* light */
+.light{background:#F5F8FC;color:#0B1220;border-color:#D7E0EA}.light .polar{background-image:linear-gradient(rgba(29,78,216,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(29,78,216,.06) 1px,transparent 1px)}.light .hdr{border-color:#0F766E}.light .muted,.light .tl time{color:#5E6B7D}.light .north .line{background:#D7E0EA}.light .north .fill{background:#0F766E}.light .north .dot{background:#0F766E;box-shadow:0 0 0 4px rgba(15,118,110,.14)}.light .north .now{color:#0F766E}.light .card{background:#fff;border-color:#D7E0EA}.light .rule .ticks{background:repeating-linear-gradient(90deg,#D7E0EA 0 1px,transparent 1px 12px)}.light .pill.warn{color:#B45309;border-color:#E6C79A}.light .pill.ok{color:#0F766E;border-color:#9FD3CC}
+.note{font:500 10px "DejaVu Sans Mono";color:var(--steel);margin-top:8px}
+</style></head><body><div class="wrap">
+<div class="small">NORDECORE · PAGE GRAPHIC FEATURE · A LOCKED</div>
+<h1>Northline + Polar Grid</h1>
+<div class="muted" style="margin-bottom:16px">Фирменная графика страниц: «Northline» (ось смены), полярная сетка, засечки секций, призрачный N-core. Всё — фон и структура, не мешает данным.</div>
+
+<div class="panel">
+<div class="polar"></div>
+<svg class="corner" viewBox="0 0 128 128"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="#E8EEF6"/></svg>
+<div class="top"><div class="brand"><svg viewBox="0 0 128 128"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="#2EC4B6" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="#E8EEF6"/><rect x="88" y="88" width="16" height="16" fill="#F5A623"/></svg><div class="w">NORDE<b>CORE</b></div></div><div class="muted">SHIFT COCKPIT · 14.11.2026</div></div>
+<div class="hdr"><div><div class="small">DAY · 06:00–14:00 · MSK</div><h2>Иванов А. · участок 3</h2><div class="muted">передаёт: Петров · evidence 0 непроверенных</div></div><div style="display:flex;gap:8px"><span class="pill ok">✓ running</span><span class="pill warn">! 2 требуют решения</span></div></div>
+
+<!-- NORTHLINE -->
+<div class="north">
+<div class="now">09:48</div>
+<div class="line"></div><div class="fill"></div><div class="risk"></div>
+<div class="dot"></div>
+<div class="tick" style="left:0"></div><div class="lbl" style="left:0">06:00</div>
+<div class="tick" style="left:25%"></div><div class="lbl" style="left:25%">08:00</div>
+<div class="tick" style="left:50%"></div><div class="lbl" style="left:50%">10:00</div>
+<div class="tick" style="left:75%"></div><div class="lbl" style="left:75%">12:00</div>
+<div class="tick" style="left:100%"></div><div class="lbl" style="left:100%">14:00</div>
+</div>
+<div class="legend"><span><i></i>прошло смены</span><span><i class="am"></i>2 risk-нотча (открытые действия)</span><span>Northline = ось смены</span></div>
+
+<div class="rule"><div class="t">Лента событий</div><div class="ticks"></div></div>
+<div class="row"><div class="card"><ul class="tl"><li><time>08:10</time>сигнал · вибрация насоса 7</li><li><time>08:15</time>подтверждено · digest 4bdcf9…</li><li><time>08:20</time>наряд создан · INC-42</li></ul></div><div class="card"><h3>Handover</h3><div class="muted">через 18 мин · принимает Петров</div><div style="margin-top:8px"><span class="pill warn">2 действия</span> <span class="pill">1 инцидент</span></div></div></div>
+</div>
+
+<div class="panel light">
+<div class="polar"></div>
+<svg class="corner" viewBox="0 0 128 128"><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="#0B1220"/></svg>
+<div class="top"><div class="brand"><svg viewBox="0 0 128 128"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="#0F766E" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="#0B1220"/><rect x="88" y="88" width="16" height="16" fill="#B45309"/></svg><div class="w">NORDE<b style="color:#0F766E">CORE</b></div></div><div class="muted">DAY LIGHT · 14.11.2026</div></div>
+<div class="hdr"><div><div class="small">DAY · 06:00–14:00</div><h2>Иванов А. · участок 3</h2><div class="muted">осталось 4 ч 12 мин</div></div><div style="display:flex;gap:8px"><span class="pill ok">✓ running</span></div></div>
+<div class="north"><div class="now">09:48</div><div class="line"></div><div class="fill" style="width:48%"></div><div class="risk"></div><div class="dot"></div><div class="tick" style="left:0"></div><div class="lbl" style="left:0">06:00</div><div class="tick" style="left:50%"></div><div class="lbl" style="left:50%">10:00</div><div class="tick" style="left:100%"></div><div class="lbl" style="left:100%">14:00</div></div>
+<div class="rule"><div class="t">Evidence / действия</div><div class="ticks"></div></div>
+<div class="row"><div class="card"><strong>Вибрация насоса 7 — норма</strong><div class="muted" style="margin-top:4px">sha256:4bdcf91c… · verified</div></div><div class="card"><strong>Принять смену</strong><div class="muted" style="margin-top:4px">чек-лист полон · 0 непроверенных</div></div></div>
+</div>
+<div class="note">Northline = 1px ось + засечки; Polar Grid = 48px сетка 5% opacity; Corner Glyph = N-core 5%; Risk Notches = amber при открытых действиях; Pulse — только при live, отключается prefers-reduced-motion.</div>
+</div></body></html>

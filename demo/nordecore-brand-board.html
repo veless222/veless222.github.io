@@ -1,0 +1,61 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NORDECORE — brand board</title>
+<style>
+:root{--p950:#070C14;--p900:#0B1220;--p800:#121B2B;--s700:#1C2637;--s600:#2A3648;--steel:#8A97A8;--ice:#E8EEF6;--teal:#2EC4B6;--amber:#F5A623;--red:#E5484D;--green:#3DD68C;--blue:#6EA8FE;--r4:4px}
+*{box-sizing:border-box}body{margin:0;background:var(--p950);color:var(--ice);font:400 15px/1.55 "Noto Sans","DejaVu Sans",system-ui,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:48px 32px}
+.small{font:500 11px/1 "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--steel);text-transform:uppercase}
+h1{font:700 56px/1.05 "Noto Sans","DejaVu Sans",sans-serif;letter-spacing:-.02em;margin:8px 0 4px}h2{font:600 24px/1.2 "Noto Sans","DejaVu Sans";margin:40px 0 14px}
+.row{display:flex;gap:16px;flex-wrap:wrap}.card{background:var(--p800);border:1px solid var(--s600);border-radius:var(--r4);padding:20px}
+.hero{display:flex;align-items:center;gap:28px;padding:28px;border:1px solid var(--s600);border-radius:var(--r4);background:linear-gradient(180deg,#0B1220,#0E1726)}
+.logo{width:64px;height:64px;flex:0 0 auto}.word{font:700 36px/1 "Noto Sans","DejaVu Sans";letter-spacing:.08em}.word b{color:var(--teal)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-left:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.sw{border-radius:var(--r4);padding:12px;font:500 12px "JetBrains Mono";color:#fff;min-height:76px;display:flex;align-items:flex-end}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:2px;font:500 12px "JetBrains Mono";border:1px solid var(--s600);background:var(--s700)}
+.ok{color:var(--teal)}.warn{color:var(--amber)}.bad{color:var(--red)}
+.evidence{max-width:420px}.evidence .hash{font:500 11px "JetBrains Mono";color:var(--steel);word-break:break-all}
+.approve{border-left:3px solid var(--amber)}.approve button{background:var(--green);color:#04110B;border:0;border-radius:2px;padding:8px 12px;font:600 13px Manrope;margin-right:8px}.approve button.reject{background:transparent;color:var(--ice);border:1px solid var(--s600)}
+.incident{border-left:3px solid var(--teal)}.tl{list-style:none;margin:0;padding:0}.tl li{padding:8px 0;border-bottom:1px dashed var(--s600);display:flex;gap:10px;font-size:13px}.tl time{color:var(--steel);font:500 11px "JetBrains Mono";min-width:52px}
+.typo{font:700 40px/1.1 "Noto Sans","DejaVu Sans"}.mono{font:500 13px "JetBrains Mono",monospace}.muted{color:var(--steel)}
+.footer{margin-top:48px;color:var(--steel);font-size:12px;border-top:1px solid var(--s600);padding-top:16px}
+</style></head><body><div class="wrap">
+<div class="small">Brand board · 14.11.2026 · Polaris design system</div>
+<div class="hero">
+<svg class="logo" viewBox="0 0 64 64" fill="none"><rect x="2" y="2" width="60" height="60" rx="6" stroke="#2EC4B6" stroke-width="2"/><path d="M18 46V20h5l18 19V20h5v26h-5L23 27v19h-5Z" fill="#E8EEF6"/><circle cx="48" cy="46" r="4" fill="#2EC4B6"/></svg>
+<div><div class="word">NORDE<b>CORE</b><span class="dot"></span></div>
+<div class="muted">North of noise · инструмент ответственности</div></div>
+</div>
+<h2>Палитра</h2>
+<div class="grid">
+<div class="sw" style="background:#070C14;border:1px solid #2A3648">polar-950</div>
+<div class="sw" style="background:#0B1220;border:1px solid #2A3648">polar-900</div>
+<div class="sw" style="background:#121B2B;border:1px solid #2A3648">polar-800</div>
+<div class="sw" style="background:#1C2637;border:1px solid #2A3648">slate-700</div>
+<div class="sw" style="background:#2A3648">slate-600</div>
+<div class="sw" style="background:#8A97A8;color:#08101C">steel-400</div>
+<div class="sw" style="background:#E8EEF6;color:#08101C">ice-100</div>
+<div class="sw" style="background:#2EC4B6;color:#04110B">signal-teal</div>
+<div class="sw" style="background:#F5A623;color:#1B1200">signal-amber</div>
+<div class="sw" style="background:#E5484D">signal-red</div>
+<div class="sw" style="background:#3DD68C;color:#04110B">signal-green</div>
+<div class="sw" style="background:#6EA8FE;color:#04110B">signal-blue</div>
+</div>
+<h2>Типографика</h2>
+<div class="card"><div class="typo">Смена держит ответственность</div><div class="mono" style="margin-top:8px">NORDECORE / INC-42 · SHA 4bdcf91c… · 08:15 MSK</div><div class="muted" style="margin-top:8px">Manrope 600 — заголовки · Golos Text — текст · JetBrains Mono — ID/телеметрия</div></div>
+<h2>UI-паттерны</h2>
+<div class="row">
+<div class="card evidence"><div class="small">Evidence card</div><div style="margin-top:8px">Вибрация насоса 7 — норма</div><div class="muted" style="font-size:13px">источник: VZOR · кадр 14:30 MSK</div><div class="hash">sha256:4bdcf91c533fe417…</div><div class="chip ok" style="margin-top:10px">✓ verified</div></div>
+<div class="card approve"><div class="small">Approval · waiting_approval</div><div style="margin-top:8px">create_ticket(наряд · подшипник)</div><div class="muted" style="font-size:13px">risk=write · tenant=A · digest 8c1f…</div><div style="margin-top:12px"><button>Allow once</button><button class="reject">Reject</button></div></div>
+<div class="card incident"><div class="small">Incident cockpit</div><ul class="tl"><li><time>08:10</time> сигнал получен</li><li><time>08:15</time> оператор подтвердил</li><li><time>08:20</time> наряд создан</li></ul></div>
+</div>
+<h2>Правила</h2>
+<div class="card"><span class="chip ok">один знак</span> <span class="chip">один шрифт</span> <span class="chip">≤2 сигнальных цвета</span> <span class="chip">dark-first</span> <span class="chip warn">без AI-градиентов</span> <span class="chip bad">без роботов/шестерёнок</span></div>
+<h2>Дневная смена</h2>
+<div class="card" style="border-left:3px solid var(--teal)">
+<div class="small">SHIFT · DAY · 06:00–14:00</div>
+<div style="font:600 20px Manrope;margin:8px 0">Иванов А. · участок 3 · осталось 4 ч 12 мин</div>
+<div class="row" style="gap:8px">
+<span class="chip ok">✓ evidence 0 непроверенных</span><span class="chip warn">! 2 открытых действия</span><span class="chip">⏱ передача через 18 мин</span><span class="chip bad">1 инцидент</span>
+</div></div>
+<div class="footer">NORDECORE · Polaris · один знак/токены для всех проектов (Autonomy Plane, Plant, Vzor, KAL). © 2026.</div>
+</div></body></html>

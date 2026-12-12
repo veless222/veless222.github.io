@@ -1,0 +1,131 @@
+{
+  "brand": "NORDECORE",
+  "product": "Polaris Design System",
+  "color": {
+    "polar": {
+      "950": "#070C14",
+      "900": "#0B1220",
+      "800": "#121B2B"
+    },
+    "slate": {
+      "700": "#1C2637",
+      "600": "#2A3648",
+      "500": "#3A475C"
+    },
+    "steel": {
+      "400": "#8A97A8",
+      "300": "#AEB9C7"
+    },
+    "ice": {
+      "100": "#E8EEF6",
+      "050": "#F5F8FC"
+    },
+    "signal": {
+      "teal": "#2EC4B6",
+      "amber": "#F5A623",
+      "red": "#E5484D",
+      "green": "#3DD68C",
+      "blue": "#6EA8FE"
+    },
+    "dataViz": [
+      "#2EC4B6",
+      "#F5A623",
+      "#6EA8FE",
+      "#E5484D",
+      "#A78BFA",
+      "#8A97A8"
+    ]
+  },
+  "typography": {
+    "display": {
+      "family": "Manrope",
+      "weights": [
+        600,
+        700
+      ]
+    },
+    "body": {
+      "family": "Golos Text, Inter",
+      "weights": [
+        400,
+        500,
+        600
+      ]
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": [
+        400,
+        500
+      ]
+    },
+    "brandDisplay": {
+      "family": "Unbounded Black",
+      "file": "fonts/unbounded-black.ttf",
+      "license": "OFL",
+      "weights": [
+        900
+      ]
+    }
+  },
+  "space": {
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "6": 24,
+    "8": 32,
+    "12": 48,
+    "16": 64
+  },
+  "radius": {
+    "sm": 2,
+    "md": 4,
+    "lg": 8
+  },
+  "status": {
+    "queued": "steel-400",
+    "running": "signal-blue",
+    "waiting_approval": "signal-amber",
+    "succeeded": "signal-teal",
+    "failed": "signal-red",
+    "timed_out": "signal-red",
+    "needs_review": "signal-amber",
+    "evidence_incomplete": "steel-300"
+  },
+  "shift": {
+    "day": {
+      "ambient": "#F5F8FC",
+      "contrast": "high",
+      "accent": "signal-teal"
+    },
+    "evening": {
+      "ambient": "#121B2B",
+      "contrast": "normal",
+      "accent": "signal-amber"
+    },
+    "night": {
+      "ambient": "#070C14",
+      "contrast": "relaxed",
+      "accent": "signal-blue"
+    },
+    "handover": {
+      "ambient": "auto",
+      "contrast": "high",
+      "accent": "signal-green"
+    }
+  },
+  "graphic": {
+    "name": "Northline",
+    "axisColor": "signal-teal",
+    "background": "polar grid 48px @5%",
+    "cornerGlyphOpacity": 0.05,
+    "riskNotchColor": "signal-amber",
+    "gridColorDark": "#6EA8FE",
+    "gridColorLight": "#1D4ED8",
+    "motion": {
+      "pulseMs": 2000,
+      "reducedMotion": "off"
+    }
+  }
+}

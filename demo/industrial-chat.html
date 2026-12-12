@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070C14">
+<meta name="description" content="NordeCore Industrial Chat — брендированный промышленный чат с Ангелиной: инструменты, evidence, approval.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>NORDECORE — Industrial Chat</title>
+<link rel="icon" href="logos/brutal-heavy.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/unbounded-black.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="industrial-chat.css">
+</head>
+<body>
+<a class="skip" href="#chat">К чату</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-logo" viewBox="0 0 128 128"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="currentColor" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/><rect x="88" y="88" width="16" height="16" fill="var(--amber)"/></symbol></svg>
+
+<div class="app">
+  <aside class="sidebar" aria-label="Навигация NordeCore">
+    <div class="brand">
+      <svg width="34" height="34" aria-hidden="true"><use href="#i-logo"/></svg>
+      <div><div class="w">NORDE<b>CORE</b></div><div class="tag">INDUSTRIAL CHAT</div></div>
+    </div>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#" aria-current="page"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12a8 8 0 1 1 16 0v5a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-5Z"/><path d="M8 11h8M8 15h5"/></svg>Чат с Ангелиной</a>
+      <a href="#"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>Инциденты <span class="badge warn" style="margin-left:auto">1</span></a>
+      <a href="#"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>Смены</a>
+      <a href="#"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3v4M18 3v4M4 7h16v14H4z"/><path d="M8 11h3v3H8z"/></svg>Инструменты <span class="badge" style="margin-left:auto">read-only</span></a>
+      <a href="#"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h4"/></svg>Знания KAL</a>
+    </nav>
+    <section class="side-card" aria-labelledby="shiftSideTitle">
+      <h3 id="shiftSideTitle">Смена</h3>
+      <div class="shift-line"><span>DAY · 06–14</span><b>09:48</b></div>
+      <div class="shift-line"><span>осталось</span><b>4 ч 12 мин</b></div>
+      <div class="shift-line"><span>оператор</span><b>Иванов А.</b></div>
+      <div class="shift-line"><span>участок</span><b>3</b></div>
+    </section>
+    <section aria-labelledby="recentTitle">
+      <h3 id="recentTitle" class="sr-only">Недавние чаты</h3>
+      <ul class="recent">
+        <li><a href="#" class="active">Вибрация насоса 7<span class="meta">09:48 · 4 сообщения</span></a></li>
+        <li><a href="#">Инцидент INC-42<span class="meta">08:20 · наряд</span></a></li>
+        <li><a href="#">Handover смены D-113<span class="meta">вчера · закрыт</span></a></li>
+      </ul>
+    </section>
+    <div class="side-foot"><span class="avatar" aria-hidden="true">ИА</span><div><div style="color:var(--text)">Иванов А.</div><div style="font:500 9px var(--mono)">оператор · участок 3</div></div></div>
+  </aside>
+
+  <main class="chat" id="chat">
+    <header class="chat-head">
+      <div class="agent-avatar" aria-hidden="true">A</div>
+      <div class="chat-title"><h1>Ангелина · промышленный ассистент</h1><p><span class="online"><span class="led" aria-hidden="true"></span> online</span> · NordeCore Industrial · смена #D-114</p></div>
+      <div class="head-right">
+        <span class="chip ok" title="Инструменты: только чтение">tools: read-only</span>
+        <button class="btn" id="themeToggle" type="button" aria-pressed="false" aria-label="Переключить светлую тему"><span id="themeLabel">☾ dark</span></button>
+        <button class="btn" id="motionToggle" type="button" aria-pressed="true" aria-label="Остановить анимации"><span id="motionLabel">motion: on</span></button>
+      </div>
+    </header>
+
+    <div class="chat-scroll" id="scroll" role="log" aria-live="polite" aria-relevant="additions" aria-label="Переписка с Ангелиной">
+      <div class="day-divider">Сегодня · DAY-смена · 09:48 MSK</div>
+
+      <article class="msg user">
+        <div class="ava" aria-hidden="true">ИА</div>
+        <div class="bubble">
+          <p>Проверь вибрацию насоса 7 и скажи, нужен ли наряд. Если не норма — подготовь действие.</p>
+          <div class="msg-meta"><span>Иванов А.</span><span>09:48</span></div>
+        </div>
+      </article>
+
+      <article class="msg assistant">
+        <div class="ava" aria-hidden="true">A</div>
+        <div class="bubble">
+          <p>Проверяю через VZOR, затем сверю с регламентом KAL. Только чтение — без изменений в OT.</p>
+          <div class="tool-call"><span>tools.search</span><b>"вибрация насос 7"</b><span class="risk read">read</span><span>→ 3 tools</span></div>
+          <div class="tool-call"><span>vzor.read</span><b>pump7.vibration</b><span class="risk read">read</span><span>→ 2.1 мм/с</span></div>
+          <div class="evidence">
+            <div><div class="v"><b>Вибрация насоса 7 — норма</b> · 2.1 мм/с (порог 4.5)</div><div class="h">sha256:4bdcf91c533fe417… · кадр 09:48 MSK</div></div>
+            <span class="ok">✓ verified</span>
+          </div>
+          <p><b>Наряд не нужен.</b> Амплитуда 2.1 мм/с ниже порога 4.5; подшипник в норме. Следующий контроль — по графику 12:00.</p>
+          <div class="sources"><a class="src" href="#">VZOR · evidence</a><a class="src" href="#">KAL · регламент-7 п.4.2</a><span class="src">confidence 0.93</span></div>
+          <div class="msg-meta"><span>Ангелина</span><span>09:48</span><span>1.2 s</span><span>read-only</span></div>
+        </div>
+      </article>
+
+      <article class="msg user">
+        <div class="ava" aria-hidden="true">ИА</div>
+        <div class="bubble"><p>А если завтра вырастет? Подготовь действие на проверку подшипника — но без выполнения.</p><div class="msg-meta"><span>Иванов А.</span><span>09:50</span></div></div>
+      </article>
+
+      <article class="msg assistant">
+        <div class="ava" aria-hidden="true">A</div>
+        <div class="bubble">
+          <p>Подготовил <b>черновик наряда</b> на проверку подшипника. Это write-действие: без approval оно не выполняется.</p>
+          <div class="tool-call"><span>tools.plan</span><b>check_bearing + create_ticket</b><span class="risk write">write</span><span>requires approval</span></div>
+          <div class="approval" role="group" aria-label="Согласование действия">
+            <div class="t">create_ticket(наряд · проверка подшипника)</div>
+            <div class="m">risk=write · tenant=A · args digest 8c1f… · nonce 8f3a… · expiry 04:59</div>
+            <div class="acts"><button class="allow" type="button" data-approve="allow" aria-label="Одобрить наряд один раз">Allow once</button><button class="reject" type="button" data-approve="reject">Reject</button></div>
+          </div>
+          <p class="muted" style="font:500 9px var(--mono);color:var(--muted);margin:0">Согласование уходит в NordeCore authority; чат лишь запрашивает решение.</p>
+          <div class="msg-meta"><span>Ангелина</span><span>09:50</span><span>waiting_approval</span></div>
+        </div>
+      </article>
+
+      <div class="msg assistant" id="typing" hidden>
+        <div class="ava" aria-hidden="true">A</div>
+        <div class="bubble"><span class="typing">Ангелина печатает <i></i><i></i><i></i></span></div>
+      </div>
+    </div>
+
+    <form class="composer" id="composer" aria-label="Сообщение Ангелине">
+      <div class="composer-top">
+        <span class="chip ok">read-only</span><span class="chip warn">write → approval</span><span class="chip">tenant A</span><span class="chip">MSK</span>
+        <span class="chip" style="margin-left:auto">⌘K tools</span>
+      </div>
+      <div class="composer-box">
+        <label class="sr-only" for="message">Сообщение</label>
+        <textarea id="message" rows="2" placeholder="Спросите про смену, evidence, инструменты… (Enter — отправить, Shift+Enter — новая строка)"></textarea>
+        <button class="send" id="send" type="submit" aria-label="Отправить сообщение">→</button>
+      </div>
+      <div class="hint"><span>Ответы с evidence и ссылками · действия только через approval</span><span>NordeCore · Polaris</span></div>
+    </form>
+  </main>
+
+  <aside class="context" aria-label="Контекст смены">
+    <section class="ctx-card" aria-labelledby="ctxShift"><h3 id="ctxShift">Смена <span class="badge ok">running</span></h3>
+      <div class="north" aria-hidden="true"><div class="now">09:48</div><div class="track"></div><div class="fill"></div><div class="dot"></div><div class="lbl" style="left:0">06</div><div class="lbl" style="left:50%">10</div><div class="lbl" style="left:100%">14</div></div>
+      <div class="ctx-row"><span>осталось</span><b>4 ч 12 мин</b></div><div class="ctx-row"><span>передаёт</span><b>Петров</b></div><div class="ctx-row"><span>MTTA</span><b>4 мин</b></div>
+    </section>
+    <section class="ctx-card" aria-labelledby="ctxActions"><h3 id="ctxActions">Открытые действия <span class="badge warn">2</span></h3>
+      <div class="ctx-row"><span>проверка подшипника</span><b style="color:var(--amber)">waiting</b></div>
+      <div class="ctx-row"><span>датчик B</span><b style="color:var(--blue)">read</b></div>
+    </section>
+    <section class="ctx-card" aria-labelledby="ctxEvidence"><h3 id="ctxEvidence">Evidence <span class="badge ok">verified</span></h3>
+      <div class="ctx-row"><span>pump7.vibration</span><b>2.1</b></div><div class="ctx-row"><span>digest</span><b>4bdcf9…</b></div><div class="ctx-row"><span>источник</span><b>VZOR</b></div>
+    </section>
+    <section class="ctx-card" aria-labelledby="ctxApprovals"><h3 id="ctxApprovals">Согласования <span class="badge warn">1</span></h3>
+      <div class="ctx-row"><span>create_ticket</span><b style="color:var(--amber)">4:59</b></div><div class="ctx-row"><span>nonce</span><b>8f3a…</b></div>
+    </section>
+    <p class="ctx-note">OT read-only · egress 0 · запись только через approval. Данные демонстрационные.</p>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<script src="industrial-chat.js" defer></script>
+</body>
+</html>

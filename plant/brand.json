@@ -1,0 +1,45 @@
+{
+  "version": 3,
+  "brand": "Nordecor",
+  "productName": "Nordecor промышленность",
+  "platform": "Nordicore",
+  "tagline": "Смена под контролем — видеть, решить, оставить след",
+  "meaning": {
+    "product": "Nordecor — лицо смены на заводе (витрина / HMI)",
+    "platform": "Nordicore — Operator Authority Layer (решение, SoT, trace)",
+    "field_edge": "Plant edge (сенсор / sidecar) — read-only evidence, не бренд продажи",
+    "roles": ["автоответчик", "секретарь", "записная книжка"]
+  },
+  "palette": {
+    "blue": "#0033a0",
+    "blue_mid": "#0057b8",
+    "cyan": "#00a3e0",
+    "sky": "#4fc3f7",
+    "bg": "#f4f8fc",
+    "ink": "#0b1f33"
+  },
+  "replacements": [
+    { "from": "Opti-Repair", "to": "Nordecor" },
+    { "from": "OptiRepair", "to": "Nordecor" },
+    { "from": "Opti Repair", "to": "Nordecor" }
+  ],
+  "hide_selectors": [
+    "[data-vendor=optirepair]",
+    ".optirepair-logo",
+    "img[alt*=Opti-Repair i]",
+    "img[src*=optirepair i]"
+  ],
+  "contact_email": "agent@nordicore.ru",
+  "docs": "docs/industrial/TWO_HOST_MODEL_PROFILES.md",
+  "runtime_target": {
+    "primary": "local_agent",
+    "ask_url": "http://127.0.0.1:8012",
+    "note": "Все seeds/smoke/обучение — на локальный Agent. videopc = поздний deploy-mirror."
+  },
+  "incident_deep_link": {
+    "agent_api_base": "http://127.0.0.1:8012",
+    "console_base": "http://127.0.0.1:5173",
+    "query_param": "incident_id",
+    "note": "Nordecor промышленность ?incident_id=… → drawer + Console IncidentCard"
+  }
+}

@@ -1,0 +1,192 @@
+/* Nordecor industrial plant brand — палитра «Росатом» (синий/голубой).
+ * Витрина = Nordecor; платформа = Nordicore.
+ * Подключать оверлеем на UI стенда videopc или в демо-странице.
+ * Канон: docs/WAVE_INDUSTRIAL_DZEN_PRODUCT_EXIT.md §4.1 · P0-C
+ */
+:root {
+  --nc-plant-blue: #0033a0;
+  --nc-plant-blue-mid: #0057b8;
+  --nc-plant-cyan: #00a3e0;
+  --nc-plant-sky: #4fc3f7;
+  --nc-plant-bg: #f4f8fc;
+  --nc-plant-ink: #0b1f33;
+  --nc-plant-muted: #5a6f86;
+  --nc-plant-panel: #ffffff;
+  --nc-plant-border: color-mix(in srgb, var(--nc-plant-blue) 18%, #d0d7e2);
+}
+
+html,
+body {
+  background: var(--nc-plant-bg) !important;
+  color: var(--nc-plant-ink);
+}
+
+/* Типичные шапки / сайдбары вендорского UI */
+header,
+.navbar,
+.top-bar,
+.app-header,
+.MuiAppBar-root,
+.v-app-bar {
+  background: linear-gradient(90deg, var(--nc-plant-blue), var(--nc-plant-blue-mid)) !important;
+  color: #fff !important;
+  border-bottom: 2px solid var(--nc-plant-cyan) !important;
+}
+
+header a,
+.navbar a,
+.top-bar a,
+.app-header a {
+  color: #fff !important;
+}
+
+a {
+  color: var(--nc-plant-blue-mid);
+}
+
+a:hover {
+  color: var(--nc-plant-cyan);
+}
+
+.btn-primary,
+button.primary,
+.v-btn--primary,
+.MuiButton-containedPrimary {
+  background: var(--nc-plant-blue-mid) !important;
+  border-color: var(--nc-plant-blue) !important;
+  color: #fff !important;
+}
+
+/* Скрыть чужие логотипы/почты, если помечены data-vendor */
+[data-vendor="optirepair"],
+.optirepair-logo,
+img[alt*="Opti-Repair" i],
+img[alt*="OptiRepair" i],
+img[src*="optirepair" i],
+img[src*="opti-repair" i] {
+  display: none !important;
+}
+
+/* Бейдж Nordecor (inject JS добавляет .nc-plant-brand-badge) */
+.nc-plant-brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.nc-plant-brand-badge__mark {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--nc-plant-cyan);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--nc-plant-cyan) 35%, transparent);
+}
+
+.nc-plant-brand-badge__name {
+  color: inherit;
+}
+
+.nc-plant-brand-badge__tag {
+  font-weight: 500;
+  opacity: 0.9;
+  font-size: 0.85em;
+}
+
+/* P1.4 Incident deep-link drawer */
+.nc-plant-incident-drawer {
+  position: fixed;
+  z-index: 99999;
+  right: 1rem;
+  bottom: 1rem;
+  width: min(22rem, calc(100vw - 2rem));
+  max-height: min(70vh, 32rem);
+  overflow: auto;
+  background: var(--nc-plant-panel);
+  color: var(--nc-plant-ink);
+  border: 1px solid var(--nc-plant-border);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px color-mix(in srgb, var(--nc-plant-blue) 28%, transparent);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.nc-plant-incident-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.7rem 0.85rem;
+  background: linear-gradient(90deg, var(--nc-plant-blue), var(--nc-plant-blue-mid));
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.nc-plant-incident-drawer__close {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nc-plant-incident-drawer__body {
+  padding: 0.75rem 0.85rem;
+  font-size: 0.88rem;
+}
+
+.nc-plant-incident-drawer__foot {
+  padding: 0 0.85rem 0.85rem;
+}
+
+.nc-plant-incident-drawer__facts {
+  margin: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.nc-plant-incident-drawer__facts > div {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 0.35rem;
+}
+
+.nc-plant-incident-drawer__facts dt {
+  margin: 0;
+  color: var(--nc-plant-muted);
+  font-size: 0.75rem;
+}
+
+.nc-plant-incident-drawer__facts dd {
+  margin: 0;
+}
+
+.nc-plant-incident-drawer__cta {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  padding: 0.55rem 0.7rem;
+  border-radius: 8px;
+  background: var(--nc-plant-blue-mid);
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 0.85rem;
+}
+
+.nc-plant-incident-drawer__cta:hover {
+  background: var(--nc-plant-cyan);
+  color: #0b1f33 !important;
+}
+
+.nc-plant-incident-drawer__err {
+  color: #a13a3a;
+  margin: 0 0 0.5rem;
+}
+
+.nc-plant-incident-drawer__muted {
+  color: var(--nc-plant-muted);
+  font-size: 0.82rem;
+}

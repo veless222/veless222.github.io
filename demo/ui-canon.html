@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NORDECORE — UI canon</title>
+<link rel="stylesheet" href="ui-canon.css"></head><body>
+<div class="shell">
+<header class="top">
+  <a class="brand" href="#" aria-label="NordeCore Console"><svg viewBox="0 0 128 128" aria-hidden="true"><rect x="4" y="4" width="120" height="120" rx="8" fill="none" stroke="currentColor" stroke-width="4"/><path d="M24 104V24h20l40 48V24h20v80H84L44 56v48H24Z" fill="currentColor"/><rect x="88" y="88" width="16" height="16" fill="#F5A623"/></svg><span class="w">NORDE<b>CORE</b></span><span class="lab">CONSOLE · INDUSTRIAL</span></a>
+  <span class="scope">Завод «Северный» · tenant A</span><span class="spacer"></span>
+  <span class="live"><i class="led"></i> live · sync 3s</span>
+  <span class="user"><span class="ava">ИА</span> Иванов А. · оператор</span>
+</header>
+<div class="body">
+<aside class="rail" aria-label="Навигация">
+  <div class="navsec">Работа</div>
+  <nav class="nav" aria-label="Рабочие разделы">
+    <a class="on" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 1 1 16 0v5a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-5Z"/><path d="M8 11h8M8 15h5"/></svg><span>Обзор смены</span></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg><span>Инциденты</span><span class="cnt">1</span></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3v4M18 3v4M4 7h16v14H4z"/><path d="M8 11h3v3H8z"/></svg><span>Действия</span><span class="cnt">2</span></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h4"/></svg><span>Знания KAL</span></a>
+  </nav>
+  <div class="navsec" style="margin-top:12px">Продукты</div>
+  <nav class="nav" aria-label="Продукты">
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg><span>Plant</span></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg><span>Vzor</span></a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M3 12h18"/></svg><span>Autonomy</span></a>
+  </nav>
+  <div class="railcard"><h3>Смена</h3><div class="row"><span>DAY · 06–14</span><b>09:48</b></div><div class="row"><span>осталось</span><b>4 ч 12 мин</b></div><div class="row"><span>передаёт</span><b>Петров</b></div></div>
+</aside>
+<main class="main">
+  <div class="crumbs"><a href="#">NordeCore</a> / Console / Обзор смены</div>
+  <div class="ph"><div><h1>Обзор смены</h1><p>Смена #D-114 · участок 3 · DAY 06:00–14:00 · 09:48 MSK</p></div><div class="actions"><button class="btn">Фильтры</button><button class="btn primary">Передать смену</button></div></div>
+  <div class="risk">⚠ <b>2 действия требуют решения</b> до конца смены: наряд на подшипник и проверка датчика B. <span class="meta" style="margin-left:auto">owner: Иванов · due 12:00</span></div>
+  <div class="kpis">
+    <div class="kpi ok"><div class="lab">Состояние</div><div class="val">Норма</div><div class="sub">pump7 · 2.1 мм/с</div></div>
+    <div class="kpi warn"><div class="lab">Открытые действия</div><div class="val">2</div><div class="sub">1 write · 1 read</div></div>
+    <div class="kpi bad"><div class="lab">Инциденты</div><div class="val">1</div><div class="sub">INC-42 · давление</div></div>
+    <div class="kpi"><div class="lab">MTTA</div><div class="val">4м</div><div class="sub">цель ≤ 5м</div></div>
+  </div>
+  <div class="grid2">
+    <section class="card"><h3>Лента событий <span class="meta">live · 4</span></h3><ul class="tl"><li><time>08:10</time><span><b>Сигнал</b> · вибрация насоса 7</span><span class="src">VZOR</span></li><li><time>08:15</time><span><b>Подтверждено</b> · digest 4bdcf9…</span><span class="src">+5м</span></li><li><time>08:20</time><span><b>Наряд создан</b> · INC-42</span><span class="src">owner ИА</span></li><li><time>08:24</time><span>Проверка датчика B запущена</span><span class="src">read</span></li></ul></section>
+    <section class="card"><h3>Открытые действия <span class="meta">2</span></h3><div class="pill warn" style="margin-bottom:6px">waiting_approval</div><div style="font-weight:600">create_ticket(наряд · подшипник)</div><div class="meta">write · owner Иванов · due 12:00 · digest 8c1f…</div><div style="height:10px"></div><div class="pill" style="margin-bottom:6px">read</div><div style="font-weight:600">check_sensor(датчик B)</div><div class="meta">read · owner Петров · due 13:00</div></section>
+  </div>
+  <div class="grid2" style="margin-top:10px">
+    <section class="card evidence"><h3>Evidence · verified <span class="meta">sha256</span></h3><div class="v">Вибрация насоса 7 — норма · 2.1 мм/с (порог 4.5)</div><div class="hash">4bdcf91c533fe417… · источник VZOR · кадр 09:48 MSK</div></section>
+    <section class="card approval"><h3>Approval · waiting <span class="meta">04:59</span></h3><div class="t">create_ticket · проверка подшипника</div><div class="m">risk=write · tenant A · nonce 8f3a… · args digest 8c1f…</div><div class="acts"><button class="allow">Allow once</button><button>Reject</button></div></section>
+  </div>
+</main>
+<aside class="ctx" aria-label="Контекст">
+  <div class="ctxcard"><h3>Смена <span class="pill ok">running</span></h3><div class="north"><div class="tr"></div><div class="fi"></div><div class="do"></div><div class="no">09:48</div><div class="lb" style="left:0">06</div><div class="lb" style="left:50%">10</div><div class="lb" style="left:100%">14</div></div><div class="row"><span>осталось</span><b>4 ч 12 мин</b></div><div class="row"><span>MTTA</span><b>4 мин</b></div></div>
+  <div class="ctxcard"><h3>Evidence <span class="pill ok">verified</span></h3><div class="row"><span>pump7.vibration</span><b>2.1</b></div><div class="row"><span>digest</span><b>4bdcf9…</b></div><div class="row"><span>источник</span><b>VZOR</b></div></div>
+  <div class="ctxcard"><h3>Согласования <span class="pill warn">1</span></h3><div class="row"><span>create_ticket</span><b style="color:var(--amber)">4:59</b></div><div class="row"><span>nonce</span><b>8f3a…</b></div></div>
+  <div class="ctxcard"><h3>Политика</h3><div class="row"><span>tools</span><b>accept_edits</b></div><div class="row"><span>OT</span><b>read-only</b></div><div class="row"><span>egress</span><b>0</b></div></div>
+</aside>
+</div>
+<footer class="status"><span>OT read-only</span><span>egress 0</span><span>sync 3s</span><span>build canon-2026-11-14</span><span style="margin-left:auto">NORDECORE · Polaris</span></footer>
+</div>
+
+<section class="gallery">
+<h2>Компоненты канона</h2><p class="lead">Один shell, один набор компонентов. Продукт меняет центр, не оболочку.</p>
+<div class="gsec">Палитра / токены</div><div class="swatches"><div class="sw" style="background:#070C14;border-color:#2A3648"></div><div class="sw" style="background:#0B1220;border-color:#2A3648"></div><div class="sw" style="background:#121B2B"></div><div class="sw" style="background:#1C2637"></div><div class="sw" style="background:#2A3648"></div><div class="sw" style="background:#8A97A8"></div><div class="sw" style="background:#E8EEF6"></div><div class="sw" style="background:#2EC4B6"></div><div class="sw" style="background:#F5A623"></div><div class="sw" style="background:#E5484D"></div><div class="sw" style="background:#3DD68C"></div><div class="sw" style="background:#6EA8FE"></div></div>
+<div class="gsec">Статусы / риск</div><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="pill ok">✓ succeeded</span><span class="pill">○ queued</span><span class="pill warn">◐ waiting_approval</span><span class="pill bad">✕ failed</span><span class="pill warn">! needs_review</span><span class="pill">◌ evidence_incomplete</span><span class="pill" style="border-color:var(--blue);color:var(--blue)">▶ running</span><span class="pill" style="border-color:var(--red);color:var(--red)">destructive</span></div>
+<div class="gsec">Таблица (sticky first col, numeric right)</div><div class="tablewrap"><table><thead><tr><th>Действие</th><th>Тип</th><th>Owner</th><th>Due</th><th>Статус</th></tr></thead><tbody><tr><td>create_ticket(наряд)</td><td>write</td><td>Иванов</td><td>12:00</td><td><span class="pill warn">waiting</span></td></tr><tr><td>check_sensor(B)</td><td>read</td><td>Петров</td><td>13:00</td><td><span class="pill ok">running</span></td></tr><tr><td>handover смены</td><td>read</td><td>Иванов</td><td>14:00</td><td><span class="pill">queued</span></td></tr></tbody></table></div>
+<div class="gsec">Состояния</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px"><div class="card"><div class="meta">loading · skeleton</div><div class="skeleton" style="margin-top:10px;width:90%"></div><div class="skeleton" style="margin-top:6px;width:70%"></div><div class="skeleton" style="margin-top:6px;width:80%"></div></div><div class="empty"><b>Пусто</b><div style="margin-top:4px">Нет открытых действий. <a href="#" style="color:var(--teal)">Создать наряд</a></div></div><div class="card" style="border-color:rgba(229,72,77,.5)"><div class="meta" style="color:var(--red)">error · retry</div><div style="margin-top:6px">Не удалось загрузить evidence.</div><div style="margin-top:8px"><button class="btn">Повторить</button></div></div></div>
+</section>
+</body></html>

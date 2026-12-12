@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nordecor · Смена под контролем</title>
+    <link rel="stylesheet" href="./brand.css" />
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", "Manrope", system-ui, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      .nc-plant-hero {
+        background: linear-gradient(120deg, var(--nc-plant-blue), var(--nc-plant-blue-mid) 55%, var(--nc-plant-cyan));
+        color: #fff;
+        padding: 2.5rem 1.5rem 2rem;
+      }
+      .nc-plant-hero h1 {
+        margin: 0.4rem 0 0.35rem;
+        font-size: clamp(1.6rem, 4vw, 2.4rem);
+        font-weight: 750;
+        letter-spacing: -0.02em;
+      }
+      .nc-plant-hero p {
+        margin: 0;
+        max-width: 36rem;
+        opacity: 0.95;
+        line-height: 1.45;
+      }
+      .nc-plant-main {
+        flex: 1;
+        padding: 1.25rem 1.5rem 2rem;
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      }
+      .nc-plant-card {
+        background: var(--nc-plant-panel);
+        border: 1px solid var(--nc-plant-border);
+        border-radius: 10px;
+        padding: 1rem 1.1rem;
+      }
+      .nc-plant-card h2 {
+        margin: 0 0 0.4rem;
+        font-size: 0.95rem;
+        color: var(--nc-plant-blue);
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      .nc-plant-card p,
+      .nc-plant-card li {
+        margin: 0;
+        color: var(--nc-plant-muted);
+        font-size: 0.92rem;
+        line-height: 1.4;
+      }
+      .nc-plant-card ul {
+        margin: 0.35rem 0 0;
+        padding-left: 1.1rem;
+      }
+      .nc-plant-metric {
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--nc-plant-ink);
+        margin-top: 0.35rem;
+      }
+      .nc-plant-foot {
+        padding: 0.85rem 1.5rem;
+        border-top: 1px solid var(--nc-plant-border);
+        font-size: 0.8rem;
+        color: var(--nc-plant-muted);
+      }
+      .nc-plant-foot a { color: var(--nc-plant-blue-mid); }
+      .nc-plant-status {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        margin-top: 0.75rem;
+        font-size: 0.85rem;
+      }
+      .nc-plant-status__dot {
+        width: 0.5rem;
+        height: 0.5rem;
+        border-radius: 50%;
+        background: #2ecc71;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nc-plant-hero">
+      <div class="nc-plant-brand-badge" aria-label="Nordecor — смена под контролем">
+        <span class="nc-plant-brand-badge__mark" aria-hidden="true"></span>
+        <span class="nc-plant-brand-badge__name">Nordecor</span>
+        <span class="nc-plant-brand-badge__tag">· Смена под контролем</span>
+      </div>
+      <h1>Операторская витрина завода</h1>
+      <p>
+        Видеть сигнал → решить → оставить след. Nordicore держит ответственность:
+        сигнал → агент → тикет с <code style="color:#fff">trace_id</code>. Не замена SCADA.
+      </p>
+      <div class="nc-plant-status"><span class="nc-plant-status__dot" aria-hidden="true"></span> Демо-стенд · бренд Nordecor</div>
+    </header>
+    <main class="nc-plant-main">
+      <article class="nc-plant-card">
+        <h2>Узел P-101</h2>
+        <p>Насос · линия A</p>
+        <div class="nc-plant-metric">4.2 <span style="font-size:0.7em;font-weight:500">мм/с RMS</span></div>
+        <p style="margin-top:0.4rem">severity · peak 118 Гц</p>
+      </article>
+      <article class="nc-plant-card">
+        <h2>Событие</h2>
+        <ul>
+          <li><code>equipment_alarm</code></li>
+          <li>bridge → Agent :8012</li>
+          <li>тикет + handoff chain</li>
+        </ul>
+      </article>
+      <article class="nc-plant-card">
+        <h2>Контур</h2>
+        <ul>
+          <li>videopc UI / Agent</li>
+          <li>sidecar :18101</li>
+          <li>консоль OT handoff</li>
+        </ul>
+      </article>
+      <article class="nc-plant-card">
+        <h2>Deep link</h2>
+        <p>P1.4: откройте с <code>?incident_id=</code> — drawer Nordecor + Console IncidentCard.</p>
+        <p style="margin-top:0.55rem">
+          <a href="?incident_id=inc_demo_pump1">Демо · inc_demo_pump1</a>
+        </p>
+      </article>
+    </main>
+    <footer class="nc-plant-foot">
+      Канон волны:
+      <a href="/docs">Agent API</a> ·
+      WAVE_INDUSTRIAL_DZEN · без бренда чужого вендора в демо.
+      Контакты: agent@nordicore.ru
+    </footer>
+    <script>
+      window.NORDICORE_PLANT_CONFIG = {
+        agentApiBase: window.location.origin,
+        consoleBase: "http://127.0.0.1:5173",
+      };
+    </script>
+    <script src="./brand-inject.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>NORDECORE — day shift light</title>
+<style>
+:root{--bg:#EEF3F8;--surface:#FFFFFF;--border:#D7E0EA;--text:#0B1220;--muted:#5E6B7D;--teal:#0F766E;--amber:#B45309;--red:#B91C1C;--green:#15803D;--blue:#1D4ED8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:400 15px/1.5 "Noto Sans","DejaVu Sans",sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:32px}h1{font:700 34px/1.1 "Noto Sans";letter-spacing:-.02em;margin:6px 0 20px}.small{font:500 11px "DejaVu Sans Mono";letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:18px}.row{display:flex;gap:14px;flex-wrap:wrap}.chip{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--border);border-radius:2px;padding:6px 10px;font:500 12px "DejaVu Sans Mono";background:#F7FAFD}
+.logo{width:40px;height:40px}.head{display:flex;align-items:center;gap:14px;margin-bottom:20px}.word{font:700 24px "Noto Sans";letter-spacing:.06em}.word b{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:10px 0 22px}.sw{border-radius:4px;padding:10px;min-height:64px;display:flex;align-items:flex-end;font:500 11px "DejaVu Sans Mono";color:#fff}
+.shift{display:flex;justify-content:space-between;align-items:center;gap:16px;border-left:4px solid var(--teal)}
+.shift h2{font:600 20px "Noto Sans";margin:0 0 4px}.muted{color:var(--muted);font-size:13px}
+.tl{list-style:none;padding:0;margin:10px 0 0}.tl li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px}.tl time{font:500 11px "DejaVu Sans Mono";color:var(--muted);min-width:52px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}.action{border-left:3px solid var(--amber);padding-left:12px}.action .t{font-weight:600}
+.handover{border:1px solid var(--green);background:#ECFDF5}.handover .btn{background:var(--green);color:#fff;border:0;border-radius:2px;padding:9px 14px;font:600 13px "Noto Sans"}
+.hash{font:500 11px "DejaVu Sans Mono";color:var(--muted);margin-top:6px;word-break:break-all}
+</style></head><body><div class="wrap">
+<div class="small">NORDECORE · DAY SHIFT · LIGHT THEME · 14.11.2026</div>
+<div class="head"><img class="logo" src="logos/logo-ncore-light.svg" alt=""><div class="word">NORDE<b>CORE</b></div></div>
+<h1>Дневная смена: светлая тема</h1>
+<div class="row" style="align-items:center"><div class="chip">contrast high</div><div class="chip">body 16 px</div><div class="chip">matte surfaces</div><div class="chip">sunlight-ready</div></div>
+<h2 style="font:600 18px;margin:24px 0 6px">Сигнальные цвета на светлом</h2>
+<div class="grid">
+<div class="sw" style="background:#0F766E">teal 7:1</div><div class="sw" style="background:#B45309">amber</div><div class="sw" style="background:#B91C1C">red</div><div class="sw" style="background:#15803D">green</div><div class="sw" style="background:#1D4ED8">blue</div>
+</div>
+<h2 style="font:600 18px;margin:0 0 8px">Шапка смены</h2>
+<div class="card shift"><div><div class="small">DAY · 06:00–14:00</div><h2>Иванов А. · участок 3 · осталось 4 ч 12 мин</h2><div class="muted">передаёт: Петров · evidence 0 непроверенных</div></div><div class="row"><span class="chip" style="border-color:#0F766E;color:#0F766E">✓ running</span><span class="chip" style="border-color:#B45309;color:#B45309">! 2 требуют решения</span></div></div>
+<div class="row" style="margin-top:14px">
+<div class="card" style="flex:1;min-width:420px"><div class="small">Лента событий</div><ul class="tl"><li><time>08:10</time> сигнал получен</li><li><time>08:15</time> оператор подтвердил</li><li><time>08:20</time> наряд создан</li></ul></div>
+<div class="card handover" style="flex:1;min-width:320px"><div class="small">HANDOVER · через 18 мин</div><div class="muted" style="margin:8px 0">принимает: Петров</div><div class="row"><span class="chip">открытых 2</span><span class="chip">инцидентов 1</span><span class="chip">evidence 0</span></div><div style="margin-top:14px"><button class="btn">Принять смену</button></div></div>
+</div>
+<div class="row" style="margin-top:14px"><div class="card action" style="flex:1"><div class="small">ACTION · write</div><div class="t">create_ticket(наряд · подшипник)</div><div class="muted">owner: Иванов · due 12:00 · tenant A · digest 8c1f…</div></div><div class="card" style="flex:1"><div class="small">EVIDENCE · verified</div><div style="margin-top:6px">Вибрация насоса 7 — норма</div><div class="hash">sha256:4bdcf91c533fe417…</div></div></div>
+</div></body></html>
