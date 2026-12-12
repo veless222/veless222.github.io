@@ -25,11 +25,13 @@ a.ghost{color:var(--acc);text-decoration:none;font-size:14px}
 ul{margin:8px 0 0 18px;padding:0}li{margin:4px 0}
 footer{margin-top:20px;color:var(--mut);font-size:12px;text-align:center}
 </style>
+<script src="https://st.max.ru/js/max-web-app.js"></script>
 </head>
 <body>
 <main>
   <span class="badge">НОРДЕКОР · ДИАГНОСТИКА</span>
   <h1>Где бизнес теряет время?</h1>
+  <p class="sub" id="hi" style="display:none">Привет! Это займёт минуту — результат можно сразу отправить в бот.</p>
   <p class="sub">4 вопроса — 1 минута. Покажем карту потерь и следующий шаг. Данные не отправляются: расчёт локальный.</p>
 
   <section class="card" id="step1">
@@ -85,17 +87,19 @@ footer{margin-top:20px;color:var(--mut);font-size:12px;text-align:center}
     <div class="q" style="margin-top:16px">Что сделать первым</div>
     <ul id="recs"></ul>
     <a class="cta" id="tg" href="https://t.me/Ops_Bot1_Bot?start=diag_maxapp">Записаться на бесплатную диагностику</a>
-    <a class="cta" id="max" href="https://max.ru/se15197421_bot?startapp=diag" style="background:transparent;color:var(--acc);border:1px solid var(--acc)">Открыть в MAX</a>
+    <a class="cta" id="max" href="https://max.ru/se15197421_bot?startapp=diag" style="background:transparent;color:var(--acc);border:1px solid var(--acc)">Отправить результат в MAX-бот</a>
     <div class="row"><button class="cta" id="copy" style="background:#0b1a2c;color:var(--ink);border:1px solid var(--line)">Скопировать итог</button></div>
     <a class="ghost" href="/">← nordicore.ru</a>
   </section>
   <footer>Nordicore · ИИ-агенты, которые работают за вас</footer>
 </main>
 <script>
+function b64url(obj){try{return btoa(unescape(encodeURIComponent(JSON.stringify(obj)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}catch(e){return ""}}
 const state={process:"",volume:"",pains:[],tools:[]};
 const $=(s)=>document.querySelector(s);
 const show=(id)=>{["step1","step2","step3","step4"].forEach(x=>$("#"+x).classList.toggle("hidden",x!==id));};
 const step2=()=>{state.process||alert("Выберите процесс");if(state.process){show("step2")}};
+try{if(window.WebApp&&WebApp.initDataUnsafe&&WebApp.initDataUnsafe.user){const u=WebApp.initDataUnsafe.user;if(u&&u.first_name){const hi=$("#hi");hi.textContent="Привет, "+u.first_name+"! Это займёт минуту — результат можно сразу отправить в бот.";hi.style.display="block";}}}catch(e){}
 $("#step1").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;state.process=b.dataset.v;[...$("#step1").querySelectorAll(".opt")].forEach(x=>x.classList.toggle("sel",x===b));setTimeout(()=>show("step2"),120);});
 $("#step2").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;state.volume=b.dataset.v;[...$("#step2").querySelectorAll(".opt")].forEach(x=>x.classList.toggle("sel",x===b));setTimeout(()=>show("step3"),120);});
 document.querySelectorAll("[data-multi]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.multi,val=b.dataset.v;const i=state[key].indexOf(val);if(i>=0)state[key].splice(i,1);else state[key].push(val);b.classList.toggle("sel",i<0);}));
@@ -108,7 +112,10 @@ $("#calc").onclick=()=>{const v=Number(state.volume||1);const pts=state.pains.le
  $("#level").textContent=pct>=50?"Высокий потенциал: автоматизация окупится быстро":"Средний потенциал: начните с одного процесса";
  const recs=[];if(state.pains.includes("manual"))recs.push("Убрать ручной ввод: бот принимает заявку и сам создаёт карточку.");if(state.pains.includes("dupes"))recs.push("Единая очередь заявок без дублей и потерь.");if(state.pains.includes("reports"))recs.push("Автоотчёт: ежедневная сводка в Telegram без Excel.");if(state.pains.includes("approvals"))recs.push("Согласования с SLA и напоминаниями.");if(!recs.length)recs.push("Начните с карты процесса на бесплатной диагностике.");
  $("#recs").innerHTML=recs.map(r=>"<li>"+r+"</li>").join("");
- $("#tg").href="https://t.me/Ops_Bot1_Bot?start=diag_maxapp";$("#max").href="https://max.ru/se15197421_bot?startapp=diag";
+ $("#tg").href="https://t.me/Ops_Bot1_Bot?start=diag_maxapp";
+ const payload="diag_"+b64url({p:state.process,v:state.volume,a:state.pains,t:state.tools,h:hours});
+ $("#max").href="https://max.ru/se15197421_bot?start="+encodeURIComponent(payload);
+ $("#max").onclick=(e)=>{try{if(window.WebApp&&WebApp.openMaxLink){e.preventDefault();WebApp.openMaxLink("https://max.ru/se15197421_bot?start="+encodeURIComponent(payload));}}catch(err){}};
  $("#result").classList.add("on");$("#result").scrollIntoView({behavior:"smooth"});
 };
 $("#copy").onclick=async()=>{const text="Диагностика Nordekor: процесс="+state.process+", объём="+state.volume+", боли="+state.pains.join(",")+", инструменты="+state.tools.join(",")+"; потенциал="+$("#hours").textContent+"/нед.";try{await navigator.clipboard.writeText(text);$("#copy").textContent="Скопировано ✓"}catch(e){prompt("Скопируйте:",text)}};
