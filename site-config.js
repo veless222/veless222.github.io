@@ -13,59 +13,35 @@ window.NORDICORE_SITE = {
    * Если зададите внешний URL — добавьте его в connect-src CSP.
    */
   analyticsEndpoint: "",
-  /** Рабочая консоль (SPA на app.*) */
-  primaryCta: { href: "https://app.nordicore.ru/", ctaId: "primary_console" },
-  /** Liveness оркестратора — обычно 200, если прокси смотрит на :3041 */
-  secondaryCta: { href: "https://api.nordicore.ru/health", ctaId: "secondary_api_health" },
+  /** Консоль: демо-снимок интерфейса (реальная консоль — только во внутреннем контуре) */
+  primaryCta: { href: "https://nordicore.ru/console/", ctaId: "primary_console" },
+  /** Хаб всех веб-интерфейсов */
+  secondaryCta: { href: "https://nordicore.ru/interfaces/", ctaId: "secondary_interfaces" },
   /**
    * Ссылки под карточками (порядок строк = порядок cards в i18n).
    * Пустой массив — без блока ссылок у этой карточки.
    */
   cardLinkRows: [
     [
-      {
-        labelRu: "HTTP /health",
-        labelEn: "HTTP /health",
-        href: "https://agent.nordicore.ru/health",
-      },
-      {
-        labelRu: "Документация API (/docs)",
-        labelEn: "API docs (/docs)",
-        href: "https://agent.nordicore.ru/docs",
-      },
+      { labelRu: "Интерфейсы", labelEn: "Interfaces", href: "/interfaces/" },
+      { labelRu: "Ops Console (демо)", labelEn: "Ops Console (demo)", href: "/console/" },
     ],
     [
-      {
-        labelRu: "Liveness /health",
-        labelEn: "Liveness /health",
-        href: "https://api.nordicore.ru/health",
-      },
-      {
-        labelRu: "Readiness /health/ready",
-        labelEn: "Readiness /health/ready",
-        href: "https://api.nordicore.ru/health/ready",
-      },
+      { labelRu: "Витрина завода", labelEn: "Plant HMI", href: "/plant/" },
+      { labelRu: "Брендовые демо-страницы", labelEn: "Brand demo pages", href: "/demo/" },
     ],
     [
-      {
-        labelRu: "Открыть консоль",
-        labelEn: "Open console",
-        href: "https://app.nordicore.ru/",
-      },
+      { labelRu: "Открыть консоль (демо)", labelEn: "Open console (demo)", href: "/console/" },
     ],
     [
-      {
-        labelRu: "Монорепозиторий на GitHub",
-        labelEn: "GitHub monorepo",
-        href: "https://github.com/veless222/Nordicore-Agent",
-      },
+      { labelRu: "Профиль на GitHub", labelEn: "GitHub profile", href: "https://github.com/veless222" },
     ],
   ],
   links: {
-    consoleApp: "https://app.nordicore.ru/",
-    agentDocs: "https://agent.nordicore.ru/docs",
-    orchestratorHealth: "https://api.nordicore.ru/health/ready",
-    repo: "https://github.com/veless222/Nordicore-Agent",
+    consoleApp: "https://nordicore.ru/console/",
+    agentDocs: "https://nordicore.ru/interfaces/",
+    orchestratorHealth: "https://nordicore.ru/plant/",
+    repo: "https://github.com/veless222",
     contact: "mailto:hello@nordicore.ru",
   },
 };
