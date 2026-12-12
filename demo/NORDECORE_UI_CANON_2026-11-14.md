@@ -1,6 +1,6 @@
-# NordeCore UI Canon (канон интерфейсов всех продуктов)
+# NORDCORE UI Canon (канон интерфейсов всех продуктов)
 
-**Статус:** обязательный канон для новых экранов и продуктов NordeCore: Console, Chat, Plant, Vzor, KAL, Autonomy Plane.
+**Статус:** обязательный канон для новых экранов и продуктов NORDCORE: Console, Chat, Plant, Vzor, KAL, Autonomy Plane.
 **Основа:** Polaris (токены), Heavy N + Unbounded Black, Northline, «тихая поверхность — громкий сигнал».
 **Правило:** продукт меняет **центр** (workspace), но **не оболочку**: шапка, навигация, контекст, статус-бар и правила одинаковы.
 

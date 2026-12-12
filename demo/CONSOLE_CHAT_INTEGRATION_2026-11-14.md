@@ -1,4 +1,4 @@
-# Встраивание бренда NordeCore в реальный чат консоли (тестовый роллаут)
+# Встраивание бренда NORDCORE в реальный чат консоли (тестовый роллаут)
 
 **Дата:** 2026-11-14. **Объект:** реальная консоль `/chat` (:5173, Vite/React 19, `nordicore-console`). **Режим:** тестово только чат, без изменения логики/API/тестовых id.
 
@@ -73,10 +73,10 @@
 - Компонент переиспользуем: для Plant/Vzor/KAL достаточно передать `projectLabel` (лейбл проекта) и при необходимости `toolsPolicy`.
 - Ограничение: project title fallback из-за 500 `/chat/projects`; policy обновляется при событии панели.
 
-## Итерация 5 (лейбл NordeCore во всей консоли)
+## Итерация 5 (лейбл NORDCORE во всей консоли)
 
 - `BrandWordmark` стал мастер-маркой: знак Heavy N + `NORDECORE` + project label; сохраняет `aria-label` (для тестов/скринридеров).
-- `ConsoleHeader` больше не прячет бренд за условием `Nordicore Agent`: на всех не-чат страницах теперь `NORDECORE | <label>` (label = `uiConfig.brand.name`, т.е. лейбл проекта).
+- `ConsoleHeader` больше не прячет бренд за условием `Nordcore Agent`: на всех не-чат страницах теперь `NORDECORE | <label>` (label = `uiConfig.brand.name`, т.е. лейбл проекта).
 - `src/styles/nordecore-brand.css` — глобальные стили wordmark (teal CORE, mono label, Unbounded/fallback); чат-тема остаётся отдельной.
 - `npm run build` — rc=0 (2.5 s).
 - Скриншоты: `console-main-brand.png` (главная), `console-chat-brand.png` (чат).

@@ -10,7 +10,7 @@ window.NORDICORE_I18N = {
     linksTitle: "Быстрые ссылки",
     linksNavLabel: "Быстрые ссылки",
     primaryCta: "Открыть консоль",
-    primaryCtaAria: "Открыть операторскую консоль NordiСore",
+    primaryCtaAria: "Открыть операторскую консоль NORDCORE",
     secondaryCta: "Интерфейсы",
     secondaryCtaAria: "Открыть хаб веб-интерфейсов NORDCORE",
     linkConsole: "Консоль (демо)",
@@ -28,13 +28,13 @@ window.NORDICORE_I18N = {
     themeLight: "Морозное утро",
     themeAria: "Тема оформления",
     metaDescription:
-      "NordiСore — AI-агент, очередь задач, консоль оператора и контроль затрат для команд.",
+      "NORDCORE — AI-агент, очередь задач, консоль оператора и контроль затрат для команд.",
     domainHintTitle: "Варианты для домена",
     domainHintBody:
       "Сейчас: nordicore.ru — витрина и хаб интерфейсов. Консоль доступна как демо-снимок (/console/), витрина завода — /plant/, брендовые демо — /demo/. Живая консоль с реальными данными — только во внутреннем контуре.",
     cards: [
       {
-        title: "NordiСore Agent",
+        title: "NORDCORE Agent",
         body: "Диалог, инструменты, MCP, гибрид с локальными моделями. HTTP API и веб-чат.",
       },
       {
@@ -59,7 +59,7 @@ window.NORDICORE_I18N = {
     linksTitle: "Quick links",
     linksNavLabel: "Quick links",
     primaryCta: "Open console",
-    primaryCtaAria: "Open the NordiСore operator console",
+    primaryCtaAria: "Open the NORDCORE operator console",
     secondaryCta: "Interfaces",
     secondaryCtaAria: "Open the NORDCORE web interfaces hub",
     linkConsole: "Console (demo)",
@@ -77,13 +77,13 @@ window.NORDICORE_I18N = {
     themeLight: "Frosty morning",
     themeAria: "Color theme",
     metaDescription:
-      "NordiСore — AI agent, task queue, operator console, and cost control for teams.",
+      "NORDCORE — AI agent, task queue, operator console, and cost control for teams.",
     domainHintTitle: "Domain layout options",
     domainHintBody:
       "Current layout: nordicore.ru — landing and interfaces hub. Console is available as a static demo (/console/), plant HMI at /plant/, brand demos at /demo/. The live console with real data stays inside the internal contour.",
     cards: [
       {
-        title: "NordiСore Agent",
+        title: "NORDCORE Agent",
         body: "Chat, tools, MCP, hybrid with on-prem models. HTTP API and web UI.",
       },
       {

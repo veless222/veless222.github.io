@@ -3,15 +3,15 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "name": "NordiСore",
+      "name": "NORDCORE",
       "url": "https://nordicore.ru/",
-      "description": "NordiСore — AI-агент, очередь задач и консоль для команд.",
+      "description": "NORDCORE — AI-агент, очередь задач и консоль для команд.",
       "inLanguage": ["ru-RU", "en-US"],
       "image": "https://nordicore.ru/og-image.png"
     },
     {
       "@type": "Organization",
-      "name": "NordiСore",
+      "name": "NORDCORE",
       "url": "https://nordicore.ru/",
       "logo": "https://nordicore.ru/favicon.svg"
     }

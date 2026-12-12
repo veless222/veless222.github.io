@@ -1,6 +1,6 @@
 /**
  * Nordecor plant brand inject — заголовки/почты без чужого вендора + P1.4 deep-link.
- * Витрина завода = Nordecor; ядро платформы = Nordicore.
+ * Витрина завода = Nordecor; ядро платформы = Nordcore.
  * Подключать после DOM: <script src=".../brand-inject.js" defer></script>
  *
  * Deep link: ?incident_id=inc_… → drawer facts + Open Console.
@@ -183,7 +183,7 @@
     foot.innerHTML =
       '<a class="nc-plant-incident-drawer__cta" href="' +
       esc(consoleUrl) +
-      '" target="_blank" rel="noopener noreferrer">Открыть IncidentCard в Nordicore Console</a>';
+      '" target="_blank" rel="noopener noreferrer">Открыть IncidentCard в Nordcore Console</a>';
 
     if (errMsg) {
       body.innerHTML =

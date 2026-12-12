@@ -1,6 +1,6 @@
 {
-  "name": "NordiСore",
-  "short_name": "NordiСore",
+  "name": "NORDCORE",
+  "short_name": "NORDCORE",
   "description": "AI-агент, очередь задач и консоль для команд.",
   "start_url": "/",
   "scope": "/",

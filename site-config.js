@@ -3,7 +3,7 @@
  * Поддомен agent.* — см. nordicore-orchestrator/deploy/reverse-proxy/Caddyfile.nordicore.example.
  */
 window.NORDICORE_SITE = {
-  brand: "NordiСore",
+  brand: "NORDCORE",
   /** Совпадайте с canonical / og:url / JSON-LD / robots / sitemap */
   canonicalUrl: "https://nordicore.ru/",
   /** "ru" | "en" | "both" — стартовый режим, если нет сохранения; "both" = как язык браузера */

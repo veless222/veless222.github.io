@@ -2,11 +2,11 @@
   "version": 3,
   "brand": "Nordecor",
   "productName": "Nordecor промышленность",
-  "platform": "Nordicore",
+  "platform": "Nordcore",
   "tagline": "Смена под контролем — видеть, решить, оставить след",
   "meaning": {
     "product": "Nordecor — лицо смены на заводе (витрина / HMI)",
-    "platform": "Nordicore — Operator Authority Layer (решение, SoT, trace)",
+    "platform": "Nordcore — Operator Authority Layer (решение, SoT, trace)",
     "field_edge": "Plant edge (сенсор / sidecar) — read-only evidence, не бренд продажи",
     "roles": ["автоответчик", "секретарь", "записная книжка"]
   },
