@@ -1,0 +1,3 @@
+Contact: mailto:hello@nordicore.ru
+Preferred-Languages: ru, en
+Canonical: https://nordicore.ru/.well-known/security.txt

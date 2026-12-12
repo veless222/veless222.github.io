@@ -1,0 +1,19 @@
+{
+  "name": "NordiСore",
+  "short_name": "NordiСore",
+  "description": "AI-агент, очередь задач и консоль для команд.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070b10",
+  "theme_color": "#070b10",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

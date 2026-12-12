@@ -1,0 +1,5 @@
+# Публичная витрина Nordicore — при смене домена проверьте Host.
+User-agent: *
+Allow: /
+
+Sitemap: https://nordicore.ru/sitemap.xml
