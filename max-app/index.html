@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Диагностика Nordekor — 30 минут</title>
+<meta name="description" content="Мини-диагностика: где бизнес теряет время на заявках, ремонтах и отчётах. 4 вопроса — карта потерь и следующий шаг.">
+<style>
+:root{--bg:#081426;--panel:#0f1f35;--line:#223b58;--ink:#eaf3ff;--mut:#93aac7;--acc:#38bdf8;--warn:#fbbf24}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:560px;margin:0 auto;padding:22px 16px 40px}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--acc);font-size:12px;letter-spacing:.6px}
+h1{font-size:26px;line-height:1.2;margin:16px 0 6px}.sub{color:var(--mut);font-size:14px;margin:0 0 18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
+.q{font-weight:700;margin-bottom:12px;font-size:17px}
+.opts{display:grid;gap:8px}
+button.opt{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#0b1a2c;color:var(--ink);font:15px/1.4 inherit;transition:.15s}
+button.opt:hover{border-color:var(--acc)}button.opt.sel{border-color:var(--acc);background:#0e2a44;box-shadow:0 0 0 1px var(--acc) inset}
+.row{display:flex;gap:10px;margin-top:14px}.row .opt{flex:1;text-align:center}
+a.cta,button.cta{display:block;text-align:center;text-decoration:none;background:var(--acc);color:#04121f;font-weight:800;padding:14px;border-radius:13px;margin-top:12px;border:0;width:100%;font-size:15px;cursor:pointer}
+a.ghost{color:var(--acc);text-decoration:none;font-size:14px}
+.hidden{display:none}.result{display:none}.result.on{display:block}
+.kpi{font-size:30px;font-weight:800;color:var(--acc);margin:6px 0}.small{color:var(--mut);font-size:13px}
+.bar{height:8px;background:#0b1a2c;border-radius:9px;overflow:hidden;margin:10px 0 4px}.bar span{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#22d3ee);width:0;transition:.3s}
+ul{margin:8px 0 0 18px;padding:0}li{margin:4px 0}
+footer{margin-top:20px;color:var(--mut);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">НОРДЕКОР · ДИАГНОСТИКА</span>
+  <h1>Где бизнес теряет время?</h1>
+  <p class="sub">4 вопроса — 1 минута. Покажем карту потерь и следующий шаг. Данные не отправляются: расчёт локальный.</p>
+
+  <section class="card" id="step1">
+    <div class="q">1. Какой процесс болит сильнее всего?</div>
+    <div class="opts">
+      <button class="opt" data-k="process" data-v="leads">Заявки и продажи</button>
+      <button class="opt" data-k="process" data-v="service">Ремонты и обслуживание</button>
+      <button class="opt" data-k="process" data-v="production">Производство</button>
+      <button class="opt" data-k="process" data-v="docs">Документы и отчёты</button>
+    </div>
+  </section>
+
+  <section class="card hidden" id="step2">
+    <div class="q">2. Сколько таких операций в день?</div>
+    <div class="opts">
+      <button class="opt" data-k="volume" data-v="1">1–10</button>
+      <button class="opt" data-k="volume" data-v="2">11–50</button>
+      <button class="opt" data-k="volume" data-v="3">51–200</button>
+      <button class="opt" data-k="volume" data-v="4">200+</button>
+    </div>
+  </section>
+
+  <section class="card hidden" id="step3">
+    <div class="q">3. Где чаще всего теряется время? <span class="small">(можно несколько)</span></div>
+    <div class="opts">
+      <button class="opt" data-multi="pains" data-v="manual">Ручной ввод и копирование</button>
+      <button class="opt" data-multi="pains" data-v="dupes">Дубли и потерянные заявки</button>
+      <button class="opt" data-multi="pains" data-v="reports">Отчёты вручную</button>
+      <button class="opt" data-multi="pains" data-v="approvals">Долгие согласования</button>
+    </div>
+    <div class="row"><button class="cta" id="to3">Дальше</button></div>
+  </section>
+
+  <section class="card hidden" id="step4">
+    <div class="q">4. Что уже используете? <span class="small">(можно несколько)</span></div>
+    <div class="opts">
+      <button class="opt" data-multi="tools" data-v="bitrix">Битрикс24</button>
+      <button class="opt" data-multi="tools" data-v="1c">1С</button>
+      <button class="opt" data-multi="tools" data-v="excel">Excel / таблицы</button>
+      <button class="opt" data-multi="tools" data-v="tg">Telegram</button>
+      <button class="opt" data-multi="tools" data-v="ozon">Ozon</button>
+      <button class="opt" data-multi="tools" data-v="none">Пока ничего</button>
+    </div>
+    <div class="row"><button class="cta" id="calc">Показать результат</button></div>
+  </section>
+
+  <section class="card result" id="result">
+    <div class="q">Ваш потенциал</div>
+    <div class="kpi" id="hours">—</div>
+    <div class="small">часов в неделю можно вернуть команде</div>
+    <div class="bar"><span id="bar"></span></div>
+    <div class="small" id="level"></div>
+    <div class="q" style="margin-top:16px">Что сделать первым</div>
+    <ul id="recs"></ul>
+    <a class="cta" id="tg" href="https://t.me/Ops_Bot1_Bot?start=diag_maxapp">Записаться на бесплатную диагностику</a>
+    <a class="cta" id="max" href="https://max.ru/se15197421_bot?startapp=diag" style="background:transparent;color:var(--acc);border:1px solid var(--acc)">Открыть в MAX</a>
+    <div class="row"><button class="cta" id="copy" style="background:#0b1a2c;color:var(--ink);border:1px solid var(--line)">Скопировать итог</button></div>
+    <a class="ghost" href="/">← nordicore.ru</a>
+  </section>
+  <footer>Nordicore · ИИ-агенты, которые работают за вас</footer>
+</main>
+<script>
+const state={process:"",volume:"",pains:[],tools:[]};
+const $=(s)=>document.querySelector(s);
+const show=(id)=>{["step1","step2","step3","step4"].forEach(x=>$("#"+x).classList.toggle("hidden",x!==id));};
+const step2=()=>{state.process||alert("Выберите процесс");if(state.process){show("step2")}};
+$("#step1").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;state.process=b.dataset.v;[...$("#step1").querySelectorAll(".opt")].forEach(x=>x.classList.toggle("sel",x===b));setTimeout(()=>show("step2"),120);});
+$("#step2").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;state.volume=b.dataset.v;[...$("#step2").querySelectorAll(".opt")].forEach(x=>x.classList.toggle("sel",x===b));setTimeout(()=>show("step3"),120);});
+document.querySelectorAll("[data-multi]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.multi,val=b.dataset.v;const i=state[key].indexOf(val);if(i>=0)state[key].splice(i,1);else state[key].push(val);b.classList.toggle("sel",i<0);}));
+$("#to3").onclick=()=>{if(!state.pains.length){alert("Отметьте хотя бы один пункт");return}show("step4")};
+$("#calc").onclick=()=>{const v=Number(state.volume||1);const pts=state.pains.length;const tools=state.tools.length;
+ const base=v*1.6+pts*0.8+(state.tools.includes("none")?1:0);
+ const hours=Math.max(3,Math.round(base*2));
+ $("#hours").textContent=hours+" ч";
+ const pct=Math.min(100,Math.round(hours/40*100));$("#bar").style.width=pct+"%";
+ $("#level").textContent=pct>=50?"Высокий потенциал: автоматизация окупится быстро":"Средний потенциал: начните с одного процесса";
+ const recs=[];if(state.pains.includes("manual"))recs.push("Убрать ручной ввод: бот принимает заявку и сам создаёт карточку.");if(state.pains.includes("dupes"))recs.push("Единая очередь заявок без дублей и потерь.");if(state.pains.includes("reports"))recs.push("Автоотчёт: ежедневная сводка в Telegram без Excel.");if(state.pains.includes("approvals"))recs.push("Согласования с SLA и напоминаниями.");if(!recs.length)recs.push("Начните с карты процесса на бесплатной диагностике.");
+ $("#recs").innerHTML=recs.map(r=>"<li>"+r+"</li>").join("");
+ $("#tg").href="https://t.me/Ops_Bot1_Bot?start=diag_maxapp";$("#max").href="https://max.ru/se15197421_bot?startapp=diag";
+ $("#result").classList.add("on");$("#result").scrollIntoView({behavior:"smooth"});
+};
+$("#copy").onclick=async()=>{const text="Диагностика Nordekor: процесс="+state.process+", объём="+state.volume+", боли="+state.pains.join(",")+", инструменты="+state.tools.join(",")+"; потенциал="+$("#hours").textContent+"/нед.";try{await navigator.clipboard.writeText(text);$("#copy").textContent="Скопировано ✓"}catch(e){prompt("Скопируйте:",text)}};
+</script>
+</body>
+</html>
