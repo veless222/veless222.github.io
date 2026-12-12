@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Нордекор — ИИ и автоматизация</title>
+<link>https://nordicore.ru/</link>
+<description>ИИ-агенты для заявок, CRM и производства: кейсы, разборы, практика.</description>
+<language>ru</language>
+<atom:link href="https://nordicore.ru/dzen.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Смена закончилась, а журнал ремонтов — это три фотографии блокнота и пара голосовых в м…</title>
+<link>https://nordicore.ru/dzen/post-36.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-36.html</guid>
+<pubDate>Sun, 13 Dec 2026 00:14:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-36.jpg" length="80920" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Сценарий, а не отчёт о внедрении: агент собирает записи смены в одну сводку — что сломалось, что починили, что ждёт запчасти. Напоминает о ближайшем ТО и показывает, где записи расходятся.</p><p>Датчики агент не заменяет и оборудованием не управляет: он только готовит сводку, а решение остаётся за мастером.</p><p>Лёгкий шаг: расскажите в комментариях, где у вас живёт журнал смены — в Excel, в 1С или на бумаге.</p><figure><img src="https://nordicore.ru/dzen/images/post-36.jpg" alt="Смена закончилась, а журнал ремонтов — это три фотографии блокнота и пара голосовых в м…"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Пилот звучит громоздко, пока не разложить его по неделям 🗓</title>
+<link>https://nordicore.ru/dzen/post-35.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-35.html</guid>
+<pubDate>Sun, 13 Dec 2026 00:07:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-35.jpg" length="75469" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Как мы его видим:</p><p>1. Неделя 1 — разбираем процесс и собираем документы, по которым агент будет отвечать.</p><p>2. Неделя 2 — собираем прототип на копии данных, в рабочие системы не заходим.</p><p>3. Неделя 3 — агент работает рядом с человеком, каждый шаг проверяется.</p><p>4. Неделя 4 — замеряем время и ошибки и решаем: расширять, менять или остановиться.</p><p>За 15 лет на заводах привыкли: сначала замер, потом решение.</p><p>Лёгкий шаг: напишите, какой процесс вы бы отдали под пилот первым, — подскажем, подойдёт ли он.</p><figure><img src="https://nordicore.ru/dzen/images/post-35.jpg" alt="Пилот звучит громоздко, пока не разложить его по неделям 🗓"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Channel name was changed to « Нордекор — ИИ и автоматизация »</title>
+<link>https://nordicore.ru/dzen/post-33.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-33.html</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Channel name was changed to « Нордекор — ИИ и автоматизация »</p>]]></content:encoded>
+</item>
+<item>
+<title>Три менеджера по шесть часов в неделю переписывают данные из письма в таблицу. Кажется,…</title>
+<link>https://nordicore.ru/dzen/post-32.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-32.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:53:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-32.jpg" length="120912" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Считаем на пальцах: 3 человека × 6 часов × 4,3 недели × 700 ₽ за час ≈ 54 000 ₽ в месяц. Если агент берёт на себя половину, это около 27 000 ₽ в месяц.</p><p>Это пример расчёта, а не результат у заказчика. Эксплуатацию агента сюда не включили, поэтому цифру считайте ориентиром.</p><p>Лёгкий шаг: напишите нам три числа — часы рутины в неделю, стоимость часа и сколько людей этим заняты. Посчитаем вместе, с чего начать.</p><figure><img src="https://nordicore.ru/dzen/images/post-32.jpg" alt="Три менеджера по шесть часов в неделю переписывают данные из письма в таблицу. Кажется,…"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Есть процесс, про который вы каждый раз думаете: «Это же можно делать не руками». А рук…</title>
+<link>https://nordicore.ru/dzen/post-31.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-31.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:46:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-31.jpg" length="131146" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Разберём его вместе за 30 минут — бесплатно.</p><p>До конца декабря берём пять задач от подписчиков: заявки, документы, 1С и Битрикс24, производство.</p><p>Что получите: какую часть можно отдать агенту, что лучше не трогать и с какого пилота начать.</p><p>Лёгкий шаг: одной строкой в комментарии или сообщением каналу — какой процесс и в какой системе он живёт.</p><figure><img src="https://nordicore.ru/dzen/images/post-31.jpg" alt="Есть процесс, про который вы каждый раз думаете: «Это же можно делать не руками». А рук…"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Нордекор — ИИ и автоматизация pinned « Многие внедряют ИИ «потому что модно». Потом выя…</title>
+<link>https://nordicore.ru/dzen/post-30.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-30.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:39:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Нордекор — ИИ и автоматизация pinned « Многие внедряют ИИ «потому что модно». Потом выясняется: процесс не описан, данные в трёх местах, а ошибка агента дороже, чем ручная работа. Я разбираю это за 30 минут: где агент реально снимает рутину, где создаёт риск, что можно запустить за 2–4 недели… »</p>]]></content:encoded>
+</item>
+<item>
+<title>Многие внедряют ИИ «потому что модно». Потом выясняется: процесс не описан, данные в тр…</title>
+<link>https://nordicore.ru/dzen/post-29.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-29.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:32:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Я разбираю это за 30 минут: где агент реально снимает рутину, где создаёт риск, что можно запустить за 2–4 недели и сколько это может сэкономить.</p><p>Бесплатно, без презентаций и обязательств. 1–3 места, кому это действительно нужно, и 1 «не надо».</p><p>Напишите «диагностика» боту: https://t.me/Ops_Bot1_Bot?start=diag_nordekor</p>]]></content:encoded>
+</item>
+<item>
+<title>Спрашиваете агента про срок поставки — а он уверенно называет дату, которой нет ни в од…</title>
+<link>https://nordicore.ru/dzen/post-28.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-28.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:25:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-28.jpg" length="107375" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>«Агент начнёт выдумывать?» Может. Поэтому агент отвечает только по вашим документам и показывает, откуда взял ответ. Если в документах ответа нет — он так и говорит.</p><p>А на первые недели — человек на проверке. Когда видно, что ошибок почти нет, проверку оставляем только для важного.</p><p>Лёгкий шаг: задайте любой нейросети вопрос о своей компании и посмотрите, назвала ли она источник. Расскажите в комментариях, что она ответила.</p><figure><img src="https://nordicore.ru/dzen/images/post-28.jpg" alt="Спрашиваете агента про срок поставки — а он уверенно называет дату, которой нет ни в од…"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Ночная смена, линия встала. Мастер листает толстый регламент и в три часа ночи звонит г…</title>
+<link>https://nordicore.ru/dzen/post-27.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-27.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:18:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-27.jpg" length="132018" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Вот здесь ИИ-агент на заводе полезен уже сегодня — и вот где ему не место.</p><p>Можно: читать теги и журналы, искать причину в регламентах, готовить черновик отчёта по смене, напоминать о плановом ТО.</p><p>Нельзя: менять уставки, управлять исполнительными механизмами, принимать решения, которые не отменить.</p><p>Принцип, который мы вынесли из 15 лет в АСУТП: агент — рядом с системой управления, не вместо неё. Ошибка агента должна стоить минуту человека, а не остановку линии.</p><p>Лёгкий шаг: вспомните последний ночной звонок со смены. Что тогда искали — причину, регламент или человека, который знает? Ответьте одним словом в комментариях.</p><figure><img src="https://nordicore.ru/dzen/images/post-27.jpg" alt="Ночная смена, линия встала. Мастер листает толстый регламент и в три часа ночи звонит г…"></figure>]]></content:encoded>
+</item>
+<item>
+<title>9:40. Менеджер ещё ни с кем не поговорил, а уже устал: заявки в почте, в мессенджерах,…</title>
+<link>https://nordicore.ru/dzen/post-25.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-25.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:11:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-25.jpg" length="120351" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Это сценарий, не отчёт о внедрении у заказчика.</p><p>Без агента: 40 минут утром — собрать заявки из пяти мест, 15 — понять, кто что хотел, ещё 20 — внести в CRM. Больше часа до первого звонка.</p><p>С агентом: заявки уже в очереди, у каждой — суть, контакт и черновик ответа. Менеджер проверяет и жмёт «да».</p><p>Что агент не делает: не обещает цены, не отвечает на претензии и ничего не пишет в CRM без человека.</p><p>Лёгкий шаг: завтра утром засеките, сколько минут проходит до первого разговора с клиентом. Пришлите время — бесплатно посчитаем, сколько из него можно вернуть.</p><figure><img src="https://nordicore.ru/dzen/images/post-25.jpg" alt="9:40. Менеджер ещё ни с кем не поговорил, а уже устал: заявки в почте, в мессенджерах,…"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Пятница, вечер. Клиент пишет в Telegram: «Сколько стоит партия?» Ответили в понедельник…</title>
+<link>https://nordicore.ru/dzen/post-24.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-24.html</guid>
+<pubDate>Sat, 12 Dec 2026 23:04:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-24.jpg" length="85576" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Знакомо? Мы видим это почти у всех, кто к нам приходит. Заявки теряются не из-за ленивых менеджеров, а потому что мест слишком много:</p><p>1. Сообщения в Telegram и ВКонтакте, на которые ответили «потом».</p><p>2. Письма с сайта, которые ушли не тому менеджеру.</p><p>3. Комментарии в Дзене, которые никто не считает заявкой.</p><p>LeadOps собирает обращения из Telegram, ВКонтакте, Дзена, X, с сайта и почты в одну очередь Битрикс24. Человек подтверждает — агент заводит лид.</p><p>Лёгкий шаг на сегодня: откройте сообщения компании и посчитайте, сколько висят без ответа дольше суток. Напишите число в комментарии — без названий, просто цифру.</p><figure><img src="https://nordicore.ru/dzen/images/post-24.jpg" alt="Пятница, вечер. Клиент пишет в Telegram: «Сколько стоит партия?» Ответили в понедельник…"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Проверка: публикация через бота Нордекор работает. Посты в канале теперь выходят автома…</title>
+<link>https://nordicore.ru/dzen/post-23.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-23.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:57:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Проверка: публикация через бота Нордекор работает. Посты в канале теперь выходят автоматически ⚙️</p>]]></content:encoded>
+</item>
+<item>
+<title>Мы по сути оптимисты: технологии открывают людям руки. Но мы настороженно смотрим, в чь…</title>
+<link>https://nordicore.ru/dzen/post-21.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-21.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:50:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Поэтому в канале не будет чудес и чужих цифр, выданных за наш результат. Если пишем «например» — это сценарий, а не отчёт о внедрении у заказчика.</p><p>К чему стремимся: ИИ-агенты, которые работают за вас — на вашем сервере и без утечек данных. До этой точки идём тем же путём, что и в автоматизации: проверить, измерить, не отдавать контуру то, чего он не заслужил.</p><p>Если есть живой процесс, где агент мог бы снять рутину — напишите нам. Коротко: что за задача, какая система, можно ли оставлять данные внутри периметра. Разберём, есть ли смысл идти дальше.</p>]]></content:encoded>
+</item>
+<item>
+<title>Как 15 лет на заводах меняют подход к ИИ</title>
+<link>https://nordicore.ru/dzen/post-20.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-20.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:43:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-20.jpg" length="123921" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Мы автоматизируем заводы давно: контроллеры, контуры, диспетчерские, где ошибку нельзя «просто перезапустить». Поэтому к ИИ-агенту относимся как к новому узлу в системе, а не как к волшебной кнопке.</p><p>Четыре правила, которых держимся:</p><p>Сначала проверить, потом доверять. Сухой прогон, теневой режим, и только затем живые действия.</p><p>Решение остаётся за человеком. Агент предлагает и готовит черновик. Остановить линию, сменить уставку, отправить клиенту, записать сделку — подтверждает человек.</p><p>Данные лучше оставить внутри. Нам ближе модели в контуре предприятия, чем облако, куда уходит всё подряд.</p><p>Без обещания «внедрим за неделю». Один узкий контур, замер, потом решение — масштабировать или нет.</p><figure><img src="https://nordicore.ru/dzen/images/post-20.jpg" alt="Как 15 лет на заводах меняют подход к ИИ"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Дальше по шагам. 15 лет на заводах научили не включать новый контур «сразу в бой»</title>
+<link>https://nordicore.ru/dzen/post-19.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-19.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:36:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Сначала уточняем контур: облако или коробка, тариф, режим CRM, какие каналы уже приносят заявки. Затем создаём входящий и исходящий вебхуки — или сразу локальное приложение, если это уже боевой контур. Настраиваем открытую линию, поля квалификации, стадии и ответственных. Почту и телефонию подключаем, только если они входят в пилот.</p><p>Проверяем цепочку на тестовых лидах. На живых заявках сначала теневой режим: агент считает оценку и пишет черновик, менеджер отвечает как обычно. Затем живой режим с подтверждением человека. Отправку без человека включаем только если черновики устойчивы и вы это явно разрешили.</p><p>Если портал коробочный, понадобится активная лицензия и сетевые доступы, иначе события могут не дойти.</p><p>Пилот разумно держать на одном канале и живом потоке, а не на всей воронке сразу.</p><p>В лидах есть персональные данные. Их обработка должна быть согласована с вашей стороны — это напоминание свериться с юристом, а не юридическая консультация.</p><p>Если хотите разобрать ваш Битрикс24 — напишите нам, как сейчас появляется заявка и где она теряется.</p>]]></content:encoded>
+</item>
+<item>
+<title>Как мы подключаем LeadOps к Битрикс24</title>
+<link>https://nordicore.ru/dzen/post-18.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-18.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:29:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-18.jpg" length="152339" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Подключение делаем как обычный инженерный контур, а не «включил и готово». Для пилота на одном портале обычно достаточно пары вебхуков: входящий — чтобы агент вызывал REST, исходящий — чтобы узнавать о новых лидах и изменениях. Если агент должен первым отвечать в открытой линии, регистрируем бота и назначаем его в линии.</p><p>Что нужно от вас на старте: человек с правом создавать вебхуки или приложение и доступный REST API; адрес портала, облако или коробка, режим CRM; какие каналы входят в пилот; кто принимает тёплый лид и кто подтверждает черновики; правила «свой клиент» и когда обязательно отдавать человеку.</p><p>Пароль администратора в чат не просим. Токены кладём в хранилище, не в переписку.</p><p>Как новый узел в заводской схеме: сначала сухой прогон, потом живой контур.</p><figure><img src="https://nordicore.ru/dzen/images/post-18.jpg" alt="Как мы подключаем LeadOps к Битрикс24"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Перед аудитом часто хватает короткого разговора: что за процесс и какая система. Беспла…</title>
+<link>https://nordicore.ru/dzen/post-17.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-17.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:22:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Цены в этом канале не ставим: публичного прайса LeadOps нет, а чужие рыночные цифры выдавать за наши не будем. Стоимость считаем после того, как понятен контур.</p><p>Порядок такой: не продаём пилот «с порога». Сначала разбор и аудит, пилот — только если есть смысл, сопровождение — в момент сдачи пилота, а не через полгода.</p><p>Если есть живой процесс — напишите нам. Разберём, с какой ступени разумнее начать.</p>]]></content:encoded>
+</item>
+<item>
+<title>Как мы работаем: аудит, пилот, сопровождение</title>
+<link>https://nordicore.ru/dzen/post-16.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-16.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:15:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-16.jpg" length="122479" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Мы не предлагаем «внедрить агента за неделю на весь контур». 15 лет в автоматизации заводов научили другому порядку: сначала понять, есть ли смысл, потом проверить на узком живом участке, и только потом оставлять контур в работе.</p><p>Аудит. Разбираем один процесс: как он идёт сейчас, какие риски по данным и контуру, окупится ли пилот. На выходе — рекомендации: где агент уместен, а где лучше не трогать.</p><p>Пилот. Один узкий контур в боевых условиях, с замером «было / стало». Агент готовит решение или черновик, человек утверждает.</p><p>Сопровождение. Короткие доработки, разбор сбоев, чтобы контур не «остыл» через пару месяцев.</p><figure><img src="https://nordicore.ru/dzen/images/post-16.jpg" alt="Как мы работаем: аудит, пилот, сопровождение"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Интеграции: чтобы системы видели друг друга</title>
+<link>https://nordicore.ru/dzen/post-14.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-14.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:08:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-14.jpg" length="112139" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Обычно учёт, CRM и SCADA живут как три мира. Заявка есть в одном месте, план — в другом, факт с линии — в третьем, и картину собирают из выгрузок.</p><p>Мы связываем эти контуры: заявка из CRM может стать планом, план — загрузкой линии, факт со SCADA — вернуться в учёт и в сделку. Тогда продажи видят более реальные сроки, производство — спрос, а не пять разрозненных таблиц.</p><p>Отдельно — маркетплейсы Ozon, Wildberries и Яндекс Маркет. Здесь подключаемся через официальный API и только к тому, что вы можете дать легально. Без «серого» обхода кабинетов.</p><p>15 лет мы встраиваем новые узлы в уже существующую схему, а не ломаем её ради красивой картинки.</p><figure><img src="https://nordicore.ru/dzen/images/post-14.jpg" alt="Интеграции: чтобы системы видели друг друга"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Это не лозунг «облако нельзя никогда». Если данные можно вынести — иногда облачный конт…</title>
+<link>https://nordicore.ru/dzen/post-13.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-13.html</guid>
+<pubDate>Sat, 12 Dec 2026 22:01:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Так мы понимаем и свой ориентир: ИИ-агенты, которые работают за вас, на вашем сервере и без утечек данных.</p><p>Если данные нельзя выносить за периметр — напишите нам, что за контур и какую задачу хотите оставить внутри. Разберём, реален ли локальный контур.</p>]]></content:encoded>
+</item>
+<item>
+<title>Локальные модели: ваш сервер, ваш периметр</title>
+<link>https://nordicore.ru/dzen/post-12.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-12.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:54:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-12.jpg" length="125596" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Технологические данные, рецептуры и договоры не обязаны уезжать в чужое облако. Модель может работать внутри вашего контура — в том числе без интернета.</p><p>Нам ближе открытые веса и модели, которые остаются на предприятии, чем красивые облака, куда уходит всё подряд. 15 лет в автоматизации научили простому: заводские данные — это контур, а не сырьё для чужого сервиса.</p><p>На своём сервере с видеокартой современные открытые модели уже справляются с поиском по документации и регламентам, разбором журналов событий, черновиками отчётов и ответами на типовые вопросы.</p><p>При необходимости дообучаем модель на ваших задачах и терминах.</p><figure><img src="https://nordicore.ru/dzen/images/post-12.jpg" alt="Локальные модели: ваш сервер, ваш периметр"></figure>]]></content:encoded>
+</item>
+<item>
+<title>С чего мы начали бы пилот — с одного узкого контура, где уже есть сигнал и понятный чел…</title>
+<link>https://nordicore.ru/dzen/post-11.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-11.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:47:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Первый контур: сбор цепочки и черновик рекомендации для технолога или оператора. Данные лучше оставить в периметре.</p><p>Замер тоже простой: сколько сейчас уходит времени от сигнала до решения, и что изменилось после пилота. Чужие цифры вендоров на свой цех не переносим.</p><p>Если у вас похожая задача на линии или в диспетчерской — напишите нам. Разберём, есть ли смысл ставить агента и где ему нельзя отдавать решение без человека.</p>]]></content:encoded>
+</item>
+<item>
+<title>ИИ на производстве: рядом с АСУТП, не вместо неё</title>
+<link>https://nordicore.ru/dzen/post-10.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-10.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:40:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-10.jpg" length="128679" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Мы 15 лет автоматизируем заводы и хорошо знаем цену ошибки: это стоящая линия. Поэтому агента не ставим «управлять цехом».</p><p>Он сидит рядом. Читает данные с датчиков и контроллеров — например, температуру и вибрацию. Если температура подшипника растёт быстрее обычного, а вибрация уже у границы, оператор получает подсказку: похоже на износ, предлагаем снизить нагрузку и вызвать механика.</p><p>Остановить линию или поменять уставку решает человек. У агента нет прав записи в контур управления.</p><p>Как в нормальной защите: автоматика подсказывает, ответственность остаётся у людей.</p><figure><img src="https://nordicore.ru/dzen/images/post-10.jpg" alt="ИИ на производстве: рядом с АСУТП, не вместо неё"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Как устроена цепочка — если сложить задуманную архитектуру</title>
+<link>https://nordicore.ru/dzen/post-9.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-9.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:33:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>Источник — форма, открытая линия, почта или другой канал, который уже создаёт лид в Битрикс24. Агент получает сигнал, читает карточку, сверяет её с вашим профилем клиента, готовит оценку и черновик.</p><p>Если заявка «своя», уточняет детали и записывает результат в поля и в таймлайн. При подходящем лиде готовятся контакт и сделка, диалог передаётся менеджеру: ответственный, задача, уведомление.</p><p>Это описание подхода и плана подключения, а не отчёт о внедрениях у заказчиков. Боевую связку с Битрикс24 мы собираем как отдельный сервис.</p><p>Если у вас Битрикс24 и заявки теряются между обращением и сделкой — напишите нам, как сейчас идёт лид. Разберём, где нужен агент, а где хватит обычной автоматизации.</p>]]></content:encoded>
+</item>
+<item>
+<title>LeadOps: агент для заявок и Битрикс24</title>
+<link>https://nordicore.ru/dzen/post-8.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-8.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:26:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-8.jpg" length="131623" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Заявки часто живут в разных местах: форма на сайте, почта, Telegram, ВКонтакте, Дзен. Пока менеджер доберётся, след уже остыл. 15 лет мы смотрим, чтобы сигнал на заводе не терялся между сменами — так же и обращение не должно теряться между чатом и сделкой.</p><p>LeadOps — наш агент для этого контура. Задумка такая: собрать входящие обращения в одну очередь, оценить, подходит ли заявка, подготовить черновик ответа на русском и карточку в Битрикс24.</p><p>В CRM и клиенту необратимое не уходит, пока человек не подтвердит. После подтверждения создаётся или обновляется сделка, у менеджера остаётся история.</p><p>Публичного тарифа нет: сначала смотрим ваш поток заявок, потом решаем, нужен ли пилот.</p><figure><img src="https://nordicore.ru/dzen/images/post-8.jpg" alt="LeadOps: агент для заявок и Битрикс24"></figure>]]></content:encoded>
+</item>
+<item>
+<title>К чему стремимся: ИИ-агенты, которые работают за вас — на вашей стороне и без утечки да…</title>
+<link>https://nordicore.ru/dzen/post-7.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-7.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:19:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<content:encoded><![CDATA[<p>LeadOps собирает обращения, уточняет задачу и готовит карточку в Битрикс24. Необратимые действия — ответ клиенту и запись в CRM — в пилоте ждут подтверждения человека.</p><p>На производстве агент сидит рядом с АСУТП и читает данные. Прав остановить линию или сменить уставку у него нет.</p><p>Локальные модели оставляем внутри периметра, в том числе без интернета.</p><p>Интеграции нужны затем, чтобы системы видели друг друга. Про маркетплейсы скажем честно отдельно: подключаемся аккуратно, без обещания «весь кабинет под ключ за неделю».</p><p>Если хотите разобрать свою задачу — напишите нам, с какого направления логичнее начать.</p>]]></content:encoded>
+</item>
+<item>
+<title>Пять направлений Нордекора</title>
+<link>https://nordicore.ru/dzen/post-4.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-4.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:12:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-4.jpg" length="111555" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>Мы — Нордекор, бренд Nordicore. 15 лет автоматизируем заводы и к ИИ относимся как к любому новому узлу: сначала проверить, потом доверять.</p><p>Коротко, чем занимаемся:</p><p>1. LeadOps — агент для заявок в связке с Битрикс24.</p><p>2. ИИ на производстве рядом с АСУТП: агент подсказывает, решение принимает человек.</p><p>3. Локальные модели на вашем сервере: данные не уходят в чужое облако.</p><p>4. Интеграции учёта, CRM, SCADA и маркетплейсов Ozon, Wildberries и Яндекс Маркета.</p><p>5. Понятные форматы работы: аудит, затем пилот, затем сопровождение.</p><p>Это не «платформа на весь холдинг с порога». Каждое направление разберём отдельно — в следующих публикациях.</p><figure><img src="https://nordicore.ru/dzen/images/post-4.jpg" alt="Пять направлений Нордекора"></figure>]]></content:encoded>
+</item>
+<item>
+<title>Нордекор — это 15 лет заводов, контроллеров и решений, которые нельзя отложить</title>
+<link>https://nordicore.ru/dzen/post-3.html</link>
+<guid isPermaLink="true">https://nordicore.ru/dzen/post-3.html</guid>
+<pubDate>Sat, 12 Dec 2026 21:05:34 +0300</pubDate>
+<category>native-draft</category>
+<category>ИИ и автоматизация</category>
+<contentType>blogs_only</contentType>
+<enclosure url="https://nordicore.ru/dzen/images/post-3.jpg" length="88387" type="image/jpeg"/>
+<content:encoded><![CDATA[<p>15 лет мы автоматизируем заводы: контроллеры, контуры регулирования, диспетчерские, где ошибка — это стоящая линия. Теперь собираем ИИ-агентов и относимся к ним так же, как к любому новому узлу в системе: сначала проверить, потом доверять.</p><p>Что мы уже делаем:</p><p>📈 LeadOps — ИИ-агент для заявок: собирает обращения из Telegram, ВКонтакте, Дзена, с сайта и почты, уточняет и заводит лиды в Битрикс24.</p><p>🏭 ИИ на производстве — агент рядом с АСУТП: читает данные с датчиков и контроллеров и подсказывает оператору, а решения принимает человек.</p><p>🔒 Локальные модели — работают на вашем сервере, данные не уходят в чужое облако.</p><p>🔗 Интеграции — связываем учёт, CRM, SCADA и маркетплейсы Ozon, Wildberries и Яндекс Маркет.</p><p>Что будем делать: новые продукты и направления. Рассказывать о них будем здесь первыми — по мере готовности, без обещаний «на бумаге».</p><p>К чему стремимся: ИИ-агенты, которые работают за вас — на вашем сервере и без утечек данных.</p><p>Чего ждать от канала: как устроены наши решения, разборы реальных задач, обновления продуктов и честные выводы — где ИИ помогает, а где лучше не трогать. Без рекламного шума.</p><p>Новости и разборы про нейросети в целом — в нашем канале NeiroReality: t.me/neirorealityV</p><p>Есть задача — напишите нам. Сайт: nordicore.ru</p><figure><img src="https://nordicore.ru/dzen/images/post-3.jpg" alt="Нордекор — это 15 лет заводов, контроллеров и решений, которые нельзя отложить"></figure>]]></content:encoded>
+</item>
+</channel>
+</rss>
