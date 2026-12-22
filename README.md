@@ -2,7 +2,7 @@
 
 ![public](docs/assets/badge-1.png) ![GitHub Pages](docs/assets/badge-2.png) ![MIT](docs/assets/badge-3.png)
 
-![NORDCORE NORDCORE — Инженерные проекты, демонстрации и материалы](docs/assets/cover.png)
+![NORDCORE — Инженерные проекты, демонстрации и материалы](docs/assets/cover.png)
 
 [Открыть сайт](https://nordicore.ru/) · [English](https://nordicore.ru/en/) · [Портфолио](https://nordicore.ru/portfolio/) · [Карта проектов](https://github.com/veless222/project-atlas)
 
