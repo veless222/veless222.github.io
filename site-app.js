@@ -502,6 +502,7 @@
     pushLink(t("ru", "linkAgentDocs"), t("en", "linkAgentDocs"), L.agentDocs);
     pushLink(t("ru", "linkOrchestratorReady"), t("en", "linkOrchestratorReady"), L.orchestratorHealth);
     pushLink(t("ru", "linkRepo"), t("en", "linkRepo"), L.repo);
+    pushLink(t("ru", "linkTelegram"), t("en", "linkTelegram"), L.telegramChannel);
     pushLink(t("ru", "linkMax"), t("en", "linkMax"), L.maxChannel);
     pushLink(t("ru", "linkVk"), t("en", "linkVk"), L.vkGroup);
     pushLink(t("ru", "linkDzen"), t("en", "linkDzen"), L.dzenChannel);

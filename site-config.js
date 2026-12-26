@@ -42,6 +42,7 @@ window.NORDICORE_SITE = {
     agentDocs: "https://nordicore.ru/interfaces/",
     orchestratorHealth: "https://nordicore.ru/plant/",
     repo: "https://github.com/veless222",
+    telegramChannel: "https://t.me/nordekor",
     maxChannel: "https://max.ru/channel_nordekor_ai",
     vkGroup: "https://vk.com/club243855461",
     dzenChannel: "https://dzen.ru/id/6b2ff1ac61ec6937aa0f4666",
