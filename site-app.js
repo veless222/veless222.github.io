@@ -502,6 +502,10 @@
     pushLink(t("ru", "linkAgentDocs"), t("en", "linkAgentDocs"), L.agentDocs);
     pushLink(t("ru", "linkOrchestratorReady"), t("en", "linkOrchestratorReady"), L.orchestratorHealth);
     pushLink(t("ru", "linkRepo"), t("en", "linkRepo"), L.repo);
+    pushLink(t("ru", "linkMax"), t("en", "linkMax"), L.maxChannel);
+    pushLink(t("ru", "linkVk"), t("en", "linkVk"), L.vkGroup);
+    pushLink(t("ru", "linkDzen"), t("en", "linkDzen"), L.dzenChannel);
+    pushLink(t("ru", "linkAllChannels"), t("en", "linkAllChannels"), L.allChannels);
 
     var linksEl = $("links");
     linksEl.setAttribute("aria-label", tAria(mode, "linksNavLabel"));
