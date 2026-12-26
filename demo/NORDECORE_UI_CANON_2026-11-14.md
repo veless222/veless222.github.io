@@ -8,7 +8,7 @@
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
-│ TOP BAR 56px: [N-core] NORDECORE · PRODUCT   env/tenant  status  user │
+│ TOP BAR 56px: [N-core] NORDCORE · PRODUCT   env/tenant  status  user │
 ├───────────────┬──────────────────────────────────────┬───────────────┤
 │ LEFT RAIL     │ PAGE HEADER: breadcrumb/title/actions │ CONTEXT 320px │
 │ 240/64px      │ RISK STRIP (только при риске)        │ shift/evidence│
@@ -31,12 +31,12 @@
 
 | Продукт | Лейбл | Центр (workspace) | Контекст |
 |---|---|---|---|
-| Console | `NORDECORE · INDUSTRIAL` | обзор смены, инциденты, действия | shift/evidence/approvals |
-| Chat | `NORDECORE · CHAT` | диалог с Ангелиной + tool-call/approval | policy/evidence/shift |
-| Plant | `NORDECORE · PLANT` | цифровой двойник, оборудование | asset/telemetry |
-| Vzor | `NORDECORE · VZOR` | evidence, отчёты, спектры | источник/версия |
-| KAL | `NORDECORE · KAL` | знания/документы/цитаты | ревизия/владелец |
-| Autonomy Plane | `NORDECORE · AUTONOMY` | SDL-задачи, агенты, runs | policy/approvals |
+| Console | `NORDCORE · INDUSTRIAL` | обзор смены, инциденты, действия | shift/evidence/approvals |
+| Chat | `NORDCORE · CHAT` | диалог с Ангелиной + tool-call/approval | policy/evidence/shift |
+| Plant | `NORDCORE · PLANT` | цифровой двойник, оборудование | asset/telemetry |
+| Vzor | `NORDCORE · VZOR` | evidence, отчёты, спектры | источник/версия |
+| KAL | `NORDCORE · KAL` | знания/документы/цитаты | ревизия/владелец |
+| Autonomy Plane | `NORDCORE · AUTONOMY` | SDL-задачи, агенты, runs | policy/approvals |
 
 ## 3. Токены (Polaris)
 
@@ -89,7 +89,7 @@
 ## 8. Реализация
 
 - Шаблон: `src/design-system/CanonShell.tsx` + `src/styles/nordecore-canon.css`.
-- Бренд-марка: `BrandWordmark` (Heavy N + NORDECORE + product label).
+- Бренд-марка: `BrandWordmark` (Heavy N + NORDCORE + product label).
 - Чат-оболочка: `BrandChatRibbon` + `ChatWorkspace` (тестовый роллаут).
 - Визуальный эталон: `nordecore-review/brand/ui-canon.html` (+ PNG).
 - Любое отклонение от канона — ADR в `docs/` и ссылка здесь.

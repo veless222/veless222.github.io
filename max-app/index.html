@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Диагностика Nordekor — 30 минут</title>
+<title>Диагностика Nordcore — 30 минут</title>
 <meta name="description" content="Мини-диагностика: где бизнес теряет время на заявках, ремонтах и отчётах. 4 вопроса — карта потерь и следующий шаг.">
 <style>
 :root{--bg:#081426;--panel:#0f1f35;--line:#223b58;--ink:#eaf3ff;--mut:#93aac7;--acc:#38bdf8;--warn:#fbbf24}
@@ -29,7 +29,7 @@ footer{margin-top:20px;color:var(--mut);font-size:12px;text-align:center}
 </head>
 <body>
 <main>
-  <span class="badge">НОРДЕКОР · ДИАГНОСТИКА</span>
+  <span class="badge">NORDCORE · ДИАГНОСТИКА</span>
   <h1>Где бизнес теряет время?</h1>
   <p class="sub" id="hi" style="display:none">Привет! Это займёт минуту — результат можно сразу отправить в бот.</p>
   <p class="sub">4 вопроса — 1 минута. Покажем карту потерь и следующий шаг. Данные не отправляются: расчёт локальный.</p>
@@ -91,7 +91,7 @@ footer{margin-top:20px;color:var(--mut);font-size:12px;text-align:center}
     <div class="row"><button class="cta" id="copy" style="background:#0b1a2c;color:var(--ink);border:1px solid var(--line)">Скопировать итог</button></div>
     <a class="ghost" href="/">← nordicore.ru</a>
   </section>
-  <footer>Nordicore · ИИ-агенты, которые работают за вас</footer>
+  <footer>Nordcore · ИИ-агенты, которые работают за вас</footer>
 </main>
 <script>
 function b64url(obj){try{return btoa(unescape(encodeURIComponent(JSON.stringify(obj)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}catch(e){return ""}}
@@ -118,7 +118,7 @@ $("#calc").onclick=()=>{const v=Number(state.volume||1);const pts=state.pains.le
  $("#max").onclick=(e)=>{try{if(window.WebApp&&WebApp.openMaxLink){e.preventDefault();WebApp.openMaxLink("https://max.ru/se15197421_bot?start="+encodeURIComponent(payload));}}catch(err){}};
  $("#result").classList.add("on");$("#result").scrollIntoView({behavior:"smooth"});
 };
-$("#copy").onclick=async()=>{const text="Диагностика Nordekor: процесс="+state.process+", объём="+state.volume+", боли="+state.pains.join(",")+", инструменты="+state.tools.join(",")+"; потенциал="+$("#hours").textContent+"/нед.";try{await navigator.clipboard.writeText(text);$("#copy").textContent="Скопировано ✓"}catch(e){prompt("Скопируйте:",text)}};
+$("#copy").onclick=async()=>{const text="Диагностика Nordcore: процесс="+state.process+", объём="+state.volume+", боли="+state.pains.join(",")+", инструменты="+state.tools.join(",")+"; потенциал="+$("#hours").textContent+"/нед.";try{await navigator.clipboard.writeText(text);$("#copy").textContent="Скопировано ✓"}catch(e){prompt("Скопируйте:",text)}};
 </script>
 </body>
 </html>
