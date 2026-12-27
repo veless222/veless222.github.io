@@ -1,4 +1,4 @@
-# Встраивание бренда NORDCORE в реальный чат консоли (тестовый роллаут)
+# Встраивание бренда NORDICORE в реальный чат консоли (тестовый роллаут)
 
 **Дата:** 2026-11-14. **Объект:** реальная консоль `/chat` (:5173, Vite/React 19, `nordicore-console`). **Режим:** тестово только чат, без изменения логики/API/тестовых id.
 
@@ -6,7 +6,7 @@
 
 | Файл | Изменение |
 |---|---|
-| `nordicore-console/src/components/BrandChatRibbon.tsx` | новый брендовый ribbon: знак A (N-core), `NORDCORE` (Unbounded Black), `INDUSTRIAL CHAT`, текущее время/смена, `tools: read-only`, мини-Northline |
+| `nordicore-console/src/components/BrandChatRibbon.tsx` | новый брендовый ribbon: знак A (N-core), `NORDICORE` (Unbounded Black), `INDUSTRIAL CHAT`, текущее время/смена, `tools: read-only`, мини-Northline |
 | `nordicore-console/src/styles/nordecore-chat-brand.css` | новый scoped-стиль только для `.nc-shell--chat-focus`: тёмная палитра Polaris, teal-акцент, карточки/пузыри/композер, ribbon, адаптив ribbon |
 | `nordicore-console/src/assets/fonts/unbounded-black.ttf` | брендовый шрифт (OFL) для wordmark |
 | `nordicore-console/src/App.tsx` | импорт `nordecore-chat-brand.css` после global/ui-polish |
@@ -18,7 +18,7 @@
 
 - тёмный «приборный» фон `#070C14`, панели `#0B1220`, карточки `#121B2B`, границы `#2A3648`;
 - акцент teal `#2EC4B6` вместо прежнего голубого `--frost`;
-- брендовый ribbon сверху: знак + `NORDCORE · INDUSTRIAL CHAT` + `DAY · HH:MM MSK` + смена + `tools: read-only` + Northline;
+- брендовый ribbon сверху: знак + `NORDICORE · INDUSTRIAL CHAT` + `DAY · HH:MM MSK` + смена + `tools: read-only` + Northline;
 - сообщения/композер/карточки — в палитре Polaris, без изменения структуры.
 
 ## Проверка
@@ -69,14 +69,14 @@
 - `ChatWorkspace` читает `loadChatUiPrefs().permissionMode` и слушает `nc-chat-policy-change`.
 - `AgentChatPanel` эмитит `nc-chat-policy-change` при изменении `permissionMode`.
 - `BrandChatRibbon` маппит режим: `readonly → read-only`, `ask`, `allowlist`, `accept_edits → accept edits`; чип `policy: …`.
-- Проверка: Playwright ribbon = `NORDCORE | INDUSTRIAL CHAT | DAY · 11:19 MSK | brand test · UI only | policy: accept edits`; `npm run build` rc=0 (2.2 s).
+- Проверка: Playwright ribbon = `NORDICORE | INDUSTRIAL CHAT | DAY · 11:19 MSK | brand test · UI only | policy: accept edits`; `npm run build` rc=0 (2.2 s).
 - Компонент переиспользуем: для Plant/Vzor/KAL достаточно передать `projectLabel` (лейбл проекта) и при необходимости `toolsPolicy`.
 - Ограничение: project title fallback из-за 500 `/chat/projects`; policy обновляется при событии панели.
 
-## Итерация 5 (лейбл NORDCORE во всей консоли)
+## Итерация 5 (лейбл NORDICORE во всей консоли)
 
-- `BrandWordmark` стал мастер-маркой: знак Heavy N + `NORDCORE` + project label; сохраняет `aria-label` (для тестов/скринридеров).
-- `ConsoleHeader` больше не прячет бренд за условием `Nordcore Agent`: на всех не-чат страницах теперь `NORDCORE | <label>` (label = `uiConfig.brand.name`, т.е. лейбл проекта).
+- `BrandWordmark` стал мастер-маркой: знак Heavy N + `NORDICORE` + project label; сохраняет `aria-label` (для тестов/скринридеров).
+- `ConsoleHeader` больше не прячет бренд за условием `Nordicore Agent`: на всех не-чат страницах теперь `NORDICORE | <label>` (label = `uiConfig.brand.name`, т.е. лейбл проекта).
 - `src/styles/nordecore-brand.css` — глобальные стили wordmark (teal CORE, mono label, Unbounded/fallback); чат-тема остаётся отдельной.
 - `npm run build` — rc=0 (2.5 s).
 - Скриншоты: `console-main-brand.png` (главная), `console-chat-brand.png` (чат).

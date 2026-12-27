@@ -1,6 +1,6 @@
-# NORDCORE UI Canon (канон интерфейсов всех продуктов)
+# NORDICORE UI Canon (канон интерфейсов всех продуктов)
 
-**Статус:** обязательный канон для новых экранов и продуктов NORDCORE: Console, Chat, Plant, Vzor, KAL, Autonomy Plane.
+**Статус:** обязательный канон для новых экранов и продуктов NORDICORE: Console, Chat, Plant, Vzor, KAL, Autonomy Plane.
 **Основа:** Polaris (токены), Heavy N + Unbounded Black, Northline, «тихая поверхность — громкий сигнал».
 **Правило:** продукт меняет **центр** (workspace), но **не оболочку**: шапка, навигация, контекст, статус-бар и правила одинаковы.
 
@@ -8,7 +8,7 @@
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
-│ TOP BAR 56px: [N-core] NORDCORE · PRODUCT   env/tenant  status  user │
+│ TOP BAR 56px: [N-core] NORDICORE · PRODUCT   env/tenant  status  user │
 ├───────────────┬──────────────────────────────────────┬───────────────┤
 │ LEFT RAIL     │ PAGE HEADER: breadcrumb/title/actions │ CONTEXT 320px │
 │ 240/64px      │ RISK STRIP (только при риске)        │ shift/evidence│
@@ -31,12 +31,12 @@
 
 | Продукт | Лейбл | Центр (workspace) | Контекст |
 |---|---|---|---|
-| Console | `NORDCORE · INDUSTRIAL` | обзор смены, инциденты, действия | shift/evidence/approvals |
-| Chat | `NORDCORE · CHAT` | диалог с Ангелиной + tool-call/approval | policy/evidence/shift |
-| Plant | `NORDCORE · PLANT` | цифровой двойник, оборудование | asset/telemetry |
-| Vzor | `NORDCORE · VZOR` | evidence, отчёты, спектры | источник/версия |
-| KAL | `NORDCORE · KAL` | знания/документы/цитаты | ревизия/владелец |
-| Autonomy Plane | `NORDCORE · AUTONOMY` | SDL-задачи, агенты, runs | policy/approvals |
+| Console | `NORDICORE · INDUSTRIAL` | обзор смены, инциденты, действия | shift/evidence/approvals |
+| Chat | `NORDICORE · CHAT` | диалог с Ангелиной + tool-call/approval | policy/evidence/shift |
+| Plant | `NORDICORE · PLANT` | цифровой двойник, оборудование | asset/telemetry |
+| Vzor | `NORDICORE · VZOR` | evidence, отчёты, спектры | источник/версия |
+| KAL | `NORDICORE · KAL` | знания/документы/цитаты | ревизия/владелец |
+| Autonomy Plane | `NORDICORE · AUTONOMY` | SDL-задачи, агенты, runs | policy/approvals |
 
 ## 3. Токены (Polaris)
 
@@ -89,7 +89,7 @@
 ## 8. Реализация
 
 - Шаблон: `src/design-system/CanonShell.tsx` + `src/styles/nordecore-canon.css`.
-- Бренд-марка: `BrandWordmark` (Heavy N + NORDCORE + product label).
+- Бренд-марка: `BrandWordmark` (Heavy N + NORDICORE + product label).
 - Чат-оболочка: `BrandChatRibbon` + `ChatWorkspace` (тестовый роллаут).
 - Визуальный эталон: `nordecore-review/brand/ui-canon.html` (+ PNG).
 - Любое отклонение от канона — ADR в `docs/` и ссылка здесь.

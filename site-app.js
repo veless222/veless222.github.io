@@ -328,7 +328,7 @@
 
   function renderImpl(mode) {
     var c = cfg();
-    var brand = c.brand || "NORDCORE";
+    var brand = c.brand || "NORDICORE";
     document.documentElement.lang =
       mode === "both" ? "mul" : mode === "en" ? "en" : "ru";
 

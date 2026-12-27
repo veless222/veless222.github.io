@@ -1,4 +1,4 @@
-/* Nordcore vitrine — cache-first static SW (no runtime tracking). */
+/* Nordicore vitrine — cache-first static SW (no runtime tracking). */
 /* eslint-disable no-restricted-globals */
 const CACHE = "nordicore-vitrine-v1";
 const PRECACHE = [
